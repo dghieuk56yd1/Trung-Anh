@@ -1,0 +1,204 @@
+#separator:Comma
+#html:false
+#columns:Chữ,Pinyin,Hán Việt,Nghĩa,Tags
+#tags column:5
+爷爷,yéye,gia gia,ông nội,hsk2 tuan06
+奶奶,nǎinai,nãi nãi,bà nội,hsk2 tuan06 chuquen
+丈夫,zhàngfu,trượng phu,chồng,hsk2 tuan06
+妻子,qīzi,thê tử,vợ,hsk2 tuan06
+男孩儿,nánháir,nam hài nhi,"con trai, cậu bé",hsk2 tuan06 chuquen
+女孩儿,nǚháir,nữ hài nhi,"con gái, cô bé",hsk2 tuan06 chuquen
+小孩儿,xiǎoháir,tiểu hài nhi,trẻ con,hsk2 tuan06 chuquen
+自己,zìjǐ,tự kỷ,"bản thân, tự mình",hsk2 tuan06
+姓,xìng,tính,họ; mang họ,hsk2 tuan06
+姓名,xìngmíng,tính danh,họ tên,hsk2 tuan06
+名,míng,danh,"tên; lượng từ chỉ người (học sinh, bác sĩ)",hsk2 tuan06 chuquen
+个子,gèzi,cá tử,"vóc dáng, chiều cao",hsk2 tuan06 chuquen
+高,gāo,cao,cao,hsk2 tuan06 chuquen
+生日,shēngrì,sinh nhật,sinh nhật,hsk2 tuan06 chuquen
+比,bǐ,tỉ,"so với, hơn (A 比 B + tính từ)",hsk2 tuan06
+过年,guònián,quá niên,"ăn Tết, đón năm mới",hsk2 tuan07
+快乐,kuàilè,khoái lạc,vui vẻ (生日快乐),hsk2 tuan07
+送,sòng,tống,tặng; tiễn; giao,hsk2 tuan07
+花 (danh từ),huā,hoa,bông hoa,hsk2 tuan07
+肉,ròu,nhục,thịt,hsk2 tuan07
+颜色,yánsè,nhan sắc,màu sắc,hsk2 tuan07
+红色,hóngsè,hồng sắc,màu đỏ,hsk2 tuan07
+白色,báisè,bạch sắc,màu trắng,hsk2 tuan07
+黑色,hēisè,hắc sắc,màu đen,hsk2 tuan07
+绿色,lǜsè,lục sắc,màu xanh lá,hsk2 tuan07
+班,bān,ban,lớp,hsk2 tuan08 chuquen
+教室,jiàoshì,giáo thất,phòng học,hsk2 tuan08
+教,jiāo,giáo,dạy,hsk2 tuan08
+高中,gāozhōng,cao trung,trường cấp 3,hsk2 tuan08 chuquen
+开学,kāixué,khai học,khai giảng,hsk2 tuan08 chuquen
+考,kǎo,khảo,"thi, kiểm tra",hsk2 tuan08
+考试,kǎoshì,khảo thí,thi; kỳ thi,hsk2 tuan08
+题,tí,đề,"câu hỏi, đề bài",hsk2 tuan08 chuquen
+词,cí,từ,từ,hsk2 tuan08
+本子,běnzi,bản tử,quyển vở,hsk2 tuan08 chuquen
+笔,bǐ,bút,bút,hsk2 tuan08
+书包,shūbāo,thư bao,cặp sách,hsk2 tuan08 chuquen
+懂,dǒng,đổng,hiểu,hsk2 tuan08
+意思,yìsi,ý tứ,ý nghĩa,hsk2 tuan08
+爱好,àihào,ái hiếu,sở thích,hsk2 tuan08 chuquen
+运动,yùndòng,vận động,"vận động, thể thao",hsk2 tuan08
+跑,pǎo,bào,chạy,hsk2 tuan08
+跑步,pǎobù,bào bộ,chạy bộ,hsk2 tuan08
+游,yóu,du,bơi,hsk2 tuan08
+游泳,yóuyǒng,du vịnh,bơi lội,hsk2 tuan08
+打,dǎ,đả,"đánh, chơi (bóng bằng tay)",hsk2 tuan08 chuquen
+踢,tī,thích,đá,hsk2 tuan08
+球,qiú,cầu,bóng,hsk2 tuan08
+篮球,lánqiú,lam cầu,bóng rổ,hsk2 tuan08
+足球,zúqiú,túc cầu,bóng đá,hsk2 tuan08
+跳舞,tiàowǔ,khiêu vũ,nhảy múa,hsk2 tuan08
+画,huà,họa,vẽ; bức tranh,hsk2 tuan08
+过 (trợ từ),guo,quá,đã từng (sau động từ: 去过),hsk2 tuan08
+着,zhe,trước,"đang, trạng thái kéo dài (sau động từ: 坐着)",hsk2 tuan08
+得,de,đắc,nối động từ với bổ ngữ (说得很好),hsk2 tuan08 chuquen
+左,zuǒ,tả,trái,hsk2 tuan09
+左边,zuǒbian,tả biên,bên trái,hsk2 tuan09
+右,yòu,hữu,phải,hsk2 tuan09
+右边,yòubian,hữu biên,bên phải,hsk2 tuan09
+前面,qiánmiàn,tiền diện,phía trước,hsk2 tuan09 chuquen
+后面,hòumiàn,hậu diện,phía sau,hsk2 tuan09 chuquen
+上面,shàngmiàn,thượng diện,phía trên,hsk2 tuan09 chuquen
+下面,xiàmiàn,hạ diện,phía dưới,hsk2 tuan09 chuquen
+里面,lǐmiàn,lý diện,bên trong,hsk2 tuan09 chuquen
+外面,wàimiàn,ngoại diện,bên ngoài,hsk2 tuan09 chuquen
+旁边,pángbiān,bàng biên,bên cạnh,hsk2 tuan09
+面,miàn,diện,hậu tố chỉ phía (前面),hsk2 tuan09 chuquen
+门,mén,môn,cửa,hsk2 tuan09
+门口,ménkǒu,môn khẩu,"cửa ra vào, trước cửa",hsk2 tuan09
+楼,lóu,lâu,tòa nhà; tầng,hsk2 tuan09
+间,jiān,gian,"gian, căn (lượng từ cho phòng)",hsk2 tuan09 chuquen
+洗手间,xǐshǒujiān,tẩy thủ gian,nhà vệ sinh,hsk2 tuan09
+酒店,jiǔdiàn,tửu điếm,khách sạn,hsk2 tuan09
+机场,jīchǎng,cơ trường,sân bay,hsk2 tuan09
+车站,chēzhàn,xa trạm,"bến xe, nhà ga",hsk2 tuan09
+站,zhàn,trạm,"bến, trạm",hsk2 tuan09
+路,lù,lộ,đường,hsk2 tuan09
+路上,lùshang,lộ thượng,trên đường,hsk2 tuan09
+走,zǒu,tẩu,đi; rời đi,hsk2 tuan09
+走路,zǒulù,tẩu lộ,đi bộ,hsk2 tuan09
+从,cóng,tòng,từ (从…到…),hsk2 tuan09
+离,lí,ly,cách (A 离 B 很近),hsk2 tuan09
+往,wǎng,vãng,về phía (往左走),hsk2 tuan09
+近,jìn,cận,gần,hsk2 tuan09
+远,yuǎn,viễn,xa,hsk2 tuan09
+身体,shēntǐ,thân thể,"cơ thể, sức khỏe",hsk2 tuan10
+头,tóu,đầu,đầu,hsk2 tuan10
+手,shǒu,thủ,tay,hsk2 tuan10 chuquen
+眼睛,yǎnjing,nhãn tình,mắt,hsk2 tuan10
+药,yào,dược,thuốc,hsk2 tuan10
+药店,yàodiàn,dược điếm,hiệu thuốc,hsk2 tuan10
+疼,téng,đông,đau,hsk2 tuan10
+舒服,shūfu,thư phục,"dễ chịu, thoải mái",hsk2 tuan10
+累,lèi,lụy,mệt,hsk2 tuan10
+晴,qíng,tình,"trời nắng, quang",hsk2 tuan10
+阴,yīn,âm,trời âm u,hsk2 tuan10
+因为,yīnwèi,nhân vị,bởi vì,hsk2 tuan10
+所以,suǒyǐ,sở dĩ,cho nên,hsk2 tuan10
+虽然,suīrán,tuy nhiên,"tuy, mặc dù",hsk2 tuan10
+但是,dànshì,đãn thị,nhưng,hsk2 tuan10
+但,dàn,đãn,nhưng (ngắn gọn),hsk2 tuan10
+为什么,wèi shénme,vị thập ma,tại sao,hsk2 tuan10
+长,cháng,trường,dài,hsk2 tuan10
+快,kuài,khoái,nhanh; sắp,hsk2 tuan10
+慢,màn,mạn,chậm,hsk2 tuan10
+坏,huài,hoại,hỏng; xấu,hsk2 tuan10
+错,cuò,thác,sai,hsk2 tuan10
+不错,búcuò,bất thác,khá tốt,hsk2 tuan10
+最,zuì,tối,nhất,hsk2 tuan10
+可能,kěnéng,khả năng,"có thể, có lẽ",hsk2 tuan10 chuquen
+希望,xīwàng,hy vọng,hy vọng,hsk2 tuan10
+笑,xiào,tiếu,cười,hsk2 tuan10
+有意思,yǒu yìsi,hữu ý tứ,thú vị,hsk2 tuan10
+没意思,méi yìsi,một ý tứ,"chán, vô vị",hsk2 tuan10
+不好意思,bù hǎoyìsi,bất hảo ý tứ,"ngại quá, xin lỗi (nhẹ)",hsk2 tuan10
+出,chū,xuất,ra,hsk2 tuan11 chuquen
+出来,chūlái,xuất lai,ra đây,hsk2 tuan11 chuquen
+出去,chūqù,xuất khứ,"ra ngoài, ra kia",hsk2 tuan11 chuquen
+进,jìn,tiến,vào,hsk2 tuan11
+进来,jìnlái,tiến lai,vào đây,hsk2 tuan11
+进去,jìnqù,tiến khứ,vào trong đó,hsk2 tuan11
+上来,shànglái,thượng lai,lên đây,hsk2 tuan11 chuquen
+上去,shàngqù,thượng khứ,lên đó,hsk2 tuan11 chuquen
+下来,xiàlái,hạ lai,xuống đây,hsk2 tuan11 chuquen
+下去,xiàqù,hạ khứ,xuống đó,hsk2 tuan11 chuquen
+回来,huílái,hồi lai,quay về đây,hsk2 tuan11 chuquen
+回去,huíqù,hồi khứ,quay về đó,hsk2 tuan11 chuquen
+过 (động từ),guò,quá,"qua, đi qua; trải qua",hsk2 tuan11
+过来,guòlái,quá lai,"lại đây, qua đây",hsk2 tuan11
+过去,guòqù,quá khứ,"qua đó, đi qua",hsk2 tuan11
+起来,qǐlái,khởi lai,"đứng dậy, dậy",hsk2 tuan11 chuquen
+出门,chūmén,xuất môn,ra khỏi nhà,hsk2 tuan11
+出国,chūguó,xuất quốc,ra nước ngoài,hsk2 tuan11 chuquen
+外国,wàiguó,ngoại quốc,nước ngoài,hsk2 tuan11 chuquen
+旅游,lǚyóu,lữ du,du lịch,hsk2 tuan11
+飞,fēi,phi,bay,hsk2 tuan11 chuquen
+机票,jīpiào,cơ phiếu,vé máy bay,hsk2 tuan11
+地铁,dìtiě,địa thiết,tàu điện ngầm,hsk2 tuan11
+公交车,gōngjiāochē,công giao xa,xe buýt,hsk2 tuan11
+打车,dǎchē,đả xa,bắt taxi,hsk2 tuan11 chuquen
+就,jiù,tựu,"thì; ngay, liền",hsk2 tuan11
+快要,kuàiyào,khoái yếu,sắp (快要…了),hsk2 tuan11
+已经,yǐjīng,dĩ kinh,đã (已经…了),hsk2 tuan11
+正,zhèng,chính,"đang, đúng lúc",hsk2 tuan11 chuquen
+开始,kāishǐ,khai thủy,bắt đầu,hsk2 tuan11
+鱼,yú,ngư,cá,hsk2 tuan12
+咖啡,kāfēi,ca phê,cà phê,hsk2 tuan12
+红茶,hóngchá,hồng trà,trà đen (hồng trà),hsk2 tuan12
+绿茶,lǜchá,lục trà,trà xanh,hsk2 tuan12
+奶茶,nǎichá,nãi trà,trà sữa,hsk2 tuan12 chuquen
+饭馆,fànguǎn,phạn quán,quán ăn,hsk2 tuan12
+点 (động từ),diǎn,điểm,"gọi (món); chấm, nhấp",hsk2 tuan12 chuquen
+商场,shāngchǎng,thương trường,trung tâm thương mại,hsk2 tuan12
+裤子,kùzi,khố tử,quần,hsk2 tuan12
+手表,shǒubiǎo,thủ biểu,đồng hồ đeo tay,hsk2 tuan12
+包,bāo,bao,"túi; gói, bọc",hsk2 tuan12 chuquen
+票,piào,phiếu,vé,hsk2 tuan12
+门票,ménpiào,môn phiếu,vé vào cửa,hsk2 tuan12
+花 (động từ),huā,hoa,"tiêu, tốn (tiền, thời gian)",hsk2 tuan12
+万,wàn,vạn,mười nghìn,hsk2 tuan12
+条,tiáo,điều,"chiếc, con (vật dài: quần, cá, đường)",hsk2 tuan12 chuquen
+拿,ná,nã,"cầm, lấy",hsk2 tuan12
+打开,dǎkāi,đả khai,mở ra,hsk2 tuan12 chuquen
+洗,xǐ,tẩy,"rửa, giặt",hsk2 tuan12
+完,wán,hoàn,"xong, hết (吃完)",hsk2 tuan12
+等,děng,đẳng,đợi,hsk2 tuan12
+帮,bāng,bang,giúp,hsk2 tuan12
+帮忙,bāngmáng,bang mang,"giúp đỡ, giúp một tay",hsk2 tuan12
+告诉,gàosu,cáo tố,nói cho biết,hsk2 tuan12
+介绍,jièshào,giới thiệu,giới thiệu,hsk2 tuan12
+准备,zhǔnbèi,chuẩn bị,chuẩn bị,hsk2 tuan12
+记得,jìde,ký đắc,"nhớ, còn nhớ",hsk2 tuan12
+忘,wàng,vong,quên,hsk2 tuan12
+让,ràng,nhượng,"để, bảo, khiến",hsk2 tuan12
+动,dòng,động,"động đậy, di chuyển",hsk2 tuan12
+时,shí,thời,"lúc, khi (văn viết)",hsk2 tuan13 chuquen
+有时,yǒushí,hữu thời,"có lúc, thỉnh thoảng",hsk2 tuan13 chuquen
+周,zhōu,chu,tuần,hsk2 tuan13
+小时候,xiǎoshíhou,tiểu thời hậu,hồi nhỏ,hsk2 tuan13 chuquen
+从小,cóngxiǎo,tòng tiểu,từ nhỏ,hsk2 tuan13
+一会儿,yíhuìr,nhất hội nhi,một lát,hsk2 tuan13 chuquen
+次,cì,thứ,lần,hsk2 tuan13
+每,měi,mỗi,mỗi,hsk2 tuan13
+经常,jīngcháng,kinh thường,thường xuyên,hsk2 tuan13
+一起,yìqǐ,nhất khởi,cùng nhau,hsk2 tuan13 chuquen
+别,bié,biệt,đừng,hsk2 tuan13
+还是,háishi,hoàn thị,hay là (câu hỏi); vẫn,hsk2 tuan13 chuquen
+跟,gēn,cân,"với, cùng",hsk2 tuan13
+地,de,địa,nối trạng ngữ với động từ (高兴地说),hsk2 tuan13
+啊,a,a,"trợ từ cảm thán (a, à)",hsk2 tuan13
+这么,zhème,giá ma,"như thế này, thế này",hsk2 tuan13 chuquen
+那么,nàme,na ma,"như thế, thế kia; vậy thì",hsk2 tuan13 chuquen
+这样,zhèyàng,giá dạng,"như vậy, thế này",hsk2 tuan13 chuquen
+那样,nàyàng,na dạng,"như thế, thế kia",hsk2 tuan13 chuquen
+位,wèi,vị,vị (lượng từ lịch sự cho người),hsk2 tuan13
+上网,shàngwǎng,thượng võng,lên mạng,hsk2 tuan13
+网上,wǎngshang,võng thượng,trên mạng,hsk2 tuan13
+事情,shìqing,sự tình,"sự việc, chuyện",hsk2 tuan13
+床,chuáng,sàng,giường,hsk2 tuan13 chuquen
+鸟,niǎo,điểu,chim,hsk2 tuan13

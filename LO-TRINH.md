@@ -44,7 +44,7 @@
 | Hack Não IELTS quyển 1 | Tuần 9–24 | Từ vựng bổ trợ, 4 từ/ngày |
 | Hack Não IELTS quyển 2 | Sau khi đạt 750 | Để dành, không chèn vào lộ trình này |
 | SuperChinese Plus | Tuần 1 | Nguồn học chính, khoảng 3 unit/tuần |
-| Danh sách từ HSK 3.0 ([300 từ HSK 1](HSK1-300-TU.md)) + Anki | Tuần 1 | Thước đo tiến độ thật |
+| Danh sách từ HSK 3.0 ([300 từ HSK 1](HSK1-300-TU.md), [200 từ HSK 2](HSK2-200-TU.md)) + Anki | Tuần 1 | Thước đo tiến độ thật |
 
 - **Vì sao gác quyển 2:** Hack Não IELTS thiên học thuật, còn TOEIC toàn ngữ cảnh văn phòng (hợp đồng, giao hàng, tuyển dụng, lịch họp). Ít giờ thì ưu tiên từ sai trong đề TOEIC.
 - Nếu kệ sách chưa có, mua thêm đúng 2 thứ: một cuốn **từ vựng TOEIC theo chủ đề** (kiểu *600 Essential Words for the TOEIC*) và một bộ **đề ETS** bản mới.
@@ -79,11 +79,11 @@
 | 1 (28/12–03/01) | **Full test đầu vào.** Vị trí danh/động/tính/trạng từ | Rà danh sách HSK 1 (3.0), vá thanh điệu | 175 |
 | 2 (04–10/01) | Thì cơ bản. Part 1, Part 5 | 了, lượng từ | 205 |
 | 3 (11–17/01) | Thì hoàn thành, hòa hợp S–V, bị động. Part 2: Wh- | 想/要/会/能, thời gian | 235 |
-| 4 (18–24/01) | to V/V-ing, modal. Part 2: Yes/No, trả lời gián tiếp | 过, 正在 | 265 |
-| 5 (25–31/01) | Giới từ, liên từ. Part 2 + Part 5 | 着. **Đề mẫu HSK 1** | 300 |
+| 4 (18–24/01) | to V/V-ing, modal. Part 2: Yes/No, trả lời gián tiếp | 在/正在, 一点儿/有点儿 | 265 |
+| 5 (25–31/01) | Giới từ, liên từ. Part 2 + Part 5 | 都/也/还/再, 太…了. **Đề mẫu HSK 1** | 300 |
 | 6 (01–07/02, **Tết 06/02**) | Ôn. Từ thứ 5: chỉ Anki + nghe | 比. Từ thứ 5: chỉ Anki | 315 |
 | 7 (08–14/02) | Mệnh đề quan hệ, so sánh, đại từ | Ôn nhẹ | 325 |
-| 8 (15–21/02) | Part 6, ôn sổ lỗi. **CN 21/02: Checkpoint 1** | 得, 一点儿/有点儿 | 355 |
+| 8 (15–21/02) | Part 6, ôn sổ lỗi. **CN 21/02: Checkpoint 1** | 过, 着, 得 | 355 |
 
 ### Giai đoạn 2: Part 3–4–7 (tuần 9–16)
 
