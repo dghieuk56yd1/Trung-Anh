@@ -1,0 +1,304 @@
+#separator:Comma
+#html:false
+#columns:Chữ,Pinyin,Hán Việt,Nghĩa,Tags
+#tags column:5
+你好,nǐ hǎo,nhĩ hảo,xin chào,hsk1 nhom01 moi
+谢谢,xièxie,tạ tạ,cảm ơn,hsk1 nhom01
+不客气,bú kèqi,bất khách khí,"không có gì, đừng khách sáo",hsk1 nhom01
+对不起,duìbuqǐ,đối bất khởi,xin lỗi,hsk1 nhom01
+没关系,méi guānxi,một quan hệ,không sao,hsk1 nhom01
+没事,méishì,một sự,"không sao, không có việc gì",hsk1 nhom01 moi
+再见,zàijiàn,tái kiến,tạm biệt,hsk1 nhom01
+请,qǐng,thỉnh,"mời; xin, làm ơn",hsk1 nhom01
+请问,qǐngwèn,thỉnh vấn,xin hỏi,hsk1 nhom01 moi
+喂,wèi,uy,a lô,hsk1 nhom01
+我,wǒ,ngã,tôi,hsk1 nhom02
+我们,wǒmen,ngã môn,"chúng tôi, chúng ta",hsk1 nhom02
+你,nǐ,nhĩ,bạn,hsk1 nhom02
+你们,nǐmen,nhĩ môn,các bạn,hsk1 nhom02 moi
+您,nín,nâm,"ông, bà, ngài (lịch sự)",hsk1 nhom02 moi
+他,tā,tha,"anh ấy, ông ấy",hsk1 nhom02
+她,tā,tha,"cô ấy, bà ấy",hsk1 nhom02
+它,tā,tha,"nó (đồ vật, con vật)",hsk1 nhom02 moi
+他们,tāmen,tha môn,họ,hsk1 nhom02 moi
+她们,tāmen,tha môn,họ (toàn nữ),hsk1 nhom02 moi
+它们,tāmen,tha môn,"chúng nó (đồ vật, con vật)",hsk1 nhom02 moi
+们,men,môn,hậu tố số nhiều chỉ người,hsk1 nhom02 moi
+大家,dàjiā,đại gia,mọi người,hsk1 nhom02 moi
+人,rén,nhân,người,hsk1 nhom03
+男,nán,nam,nam,hsk1 nhom03 moi
+女,nǚ,nữ,nữ,hsk1 nhom03 moi
+家,jiā,gia,"nhà; lượng từ cho công ty, cửa hàng",hsk1 nhom03
+家人,jiārén,gia nhân,người nhà,hsk1 nhom03 moi
+爸爸,bàba,ba ba,bố,hsk1 nhom03
+妈妈,māma,ma ma,mẹ,hsk1 nhom03
+哥哥,gēge,ca ca,anh trai,hsk1 nhom03 moi
+姐姐,jiějie,thư thư (tỷ tỷ),chị gái,hsk1 nhom03 moi
+弟弟,dìdi,đệ đệ,em trai,hsk1 nhom03 moi
+妹妹,mèimei,muội muội,em gái,hsk1 nhom03 moi
+儿子,érzi,nhi tử,con trai,hsk1 nhom03
+女儿,nǚ'ér,nữ nhi,con gái,hsk1 nhom03
+孩子,háizi,hài tử,"trẻ con, con cái",hsk1 nhom03 moi
+朋友,péngyou,bằng hữu,bạn bè,hsk1 nhom03
+男朋友,nánpéngyou,nam bằng hữu,bạn trai,hsk1 nhom03 moi
+女朋友,nǚpéngyou,nữ bằng hữu,bạn gái,hsk1 nhom03 moi
+小朋友,xiǎopéngyǒu,tiểu bằng hữu,"bạn nhỏ, em nhỏ",hsk1 nhom03 moi
+先生,xiānsheng,tiên sinh,"ông, ngài; chồng",hsk1 nhom03
+女士,nǚshì,nữ sĩ,"bà, quý bà",hsk1 nhom03 moi
+名字,míngzi,danh tự,tên,hsk1 nhom03
+学校,xuéxiào,học hiệu,trường học,hsk1 nhom04
+小学,xiǎoxué,tiểu học,trường tiểu học,hsk1 nhom04 moi
+中学,zhōngxué,trung học,trường trung học,hsk1 nhom04 moi
+大学,dàxué,đại học,trường đại học,hsk1 nhom04 moi
+学生,xuéshēng,học sinh,học sinh,hsk1 nhom04
+小学生,xiǎoxuéshēng,tiểu học sinh,học sinh tiểu học,hsk1 nhom04 moi
+中学生,zhōngxuéshēng,trung học sinh,học sinh trung học,hsk1 nhom04 moi
+大学生,dàxuéshēng,đại học sinh,sinh viên,hsk1 nhom04 moi
+老师,lǎoshī,lão sư,giáo viên,hsk1 nhom04
+同学,tóngxué,đồng học,bạn học,hsk1 nhom04
+课,kè,khóa,"bài học, tiết học",hsk1 nhom04 moi
+上学,shàngxué,thượng học,đi học,hsk1 nhom04 moi
+上课,shàngkè,thượng khóa,"vào học, lên lớp",hsk1 nhom04 moi
+下课,xiàkè,hạ khóa,tan học,hsk1 nhom04 moi
+学,xué,học,học,hsk1 nhom04 moi
+学习,xuéxí,học tập,học tập,hsk1 nhom04
+读,dú,độc,đọc,hsk1 nhom04
+读书,dúshū,độc thư,đọc sách; đi học,hsk1 nhom04 moi
+写,xiě,tả,viết,hsk1 nhom04
+书,shū,thư,sách,hsk1 nhom04
+字,zì,tự,chữ,hsk1 nhom04
+汉字,Hànzì,Hán tự,chữ Hán,hsk1 nhom04 moi
+汉语,Hànyǔ,Hán ngữ,tiếng Hán,hsk1 nhom04
+中文,Zhōngwén,Trung văn,tiếng Trung,hsk1 nhom04 moi
+中国,Zhōngguó,Trung Quốc,Trung Quốc,hsk1 nhom04
+国,guó,quốc,"nước, quốc gia",hsk1 nhom04 moi
+问,wèn,vấn,hỏi,hsk1 nhom04 moi
+问题,wèntí,vấn đề,"câu hỏi, vấn đề",hsk1 nhom04 moi
+工作,gōngzuò,công tác,công việc; làm việc,hsk1 nhom05
+公司,gōngsī,công ty,công ty,hsk1 nhom05 moi
+上班,shàngbān,thượng ban,đi làm,hsk1 nhom05 moi
+下班,xiàbān,hạ ban,tan làm,hsk1 nhom05 moi
+医生,yīshēng,y sinh,bác sĩ,hsk1 nhom05
+医院,yīyuàn,y viện,bệnh viện,hsk1 nhom05
+病,bìng,bệnh,bệnh; bị ốm,hsk1 nhom05 moi
+生病,shēngbìng,sinh bệnh,bị ốm,hsk1 nhom05 moi
+看病,kànbìng,khán bệnh,khám bệnh,hsk1 nhom05 moi
+事,shì,sự,"việc, chuyện",hsk1 nhom05 moi
+零,líng,linh,số 0,hsk1 nhom06 moi
+一,yī,nhất,một,hsk1 nhom06
+二,èr,nhị,hai (số đếm),hsk1 nhom06
+两,liǎng,lưỡng,hai (đi với lượng từ: 两个),hsk1 nhom06 moi
+三,sān,tam,ba,hsk1 nhom06
+四,sì,tứ,bốn,hsk1 nhom06
+五,wǔ,ngũ,năm,hsk1 nhom06
+六,liù,lục,sáu,hsk1 nhom06
+七,qī,thất,bảy,hsk1 nhom06
+八,bā,bát,tám,hsk1 nhom06
+九,jiǔ,cửu,chín,hsk1 nhom06
+十,shí,thập,mười,hsk1 nhom06
+百,bǎi,bách,trăm,hsk1 nhom06 moi
+千,qiān,thiên,nghìn,hsk1 nhom06 moi
+半,bàn,bán,"nửa, rưỡi",hsk1 nhom06 moi
+一半,yíbàn,nhất bán,một nửa,hsk1 nhom06 moi
+第,dì,đệ,thứ (số thứ tự),hsk1 nhom06 moi
+个,gè,cá,"cái, người (lượng từ chung)",hsk1 nhom06
+本,běn,bản,quyển (sách),hsk1 nhom06
+件,jiàn,kiện,"cái (áo), việc",hsk1 nhom06 moi
+口,kǒu,khẩu,miệng; người (số người trong nhà),hsk1 nhom06 moi
+只,zhī,chích,con (động vật); chiếc,hsk1 nhom06 moi
+块,kuài,khối,"đồng (tiền, khẩu ngữ); miếng",hsk1 nhom06
+元,yuán,nguyên,"đồng, tệ (văn viết)",hsk1 nhom06 moi
+岁,suì,tuế,tuổi,hsk1 nhom06
+些,xiē,ta,"vài, một ít (这些)",hsk1 nhom06
+一些,yìxiē,nhất ta,"một vài, một số",hsk1 nhom06 moi
+一点儿,yìdiǎnr,nhất điểm nhi,một chút (sau động/tính từ),hsk1 nhom06
+一下,yíxià,nhất hạ,"một chút, một lát (sau động từ)",hsk1 nhom06 moi
+年,nián,niên,năm,hsk1 nhom07
+月,yuè,nguyệt,tháng,hsk1 nhom07
+日,rì,nhật,ngày (văn viết),hsk1 nhom07 moi
+号,hào,"hào, hiệu","ngày (khẩu ngữ); số (nhà, phòng)",hsk1 nhom07
+天,tiān,thiên,ngày; trời,hsk1 nhom07 moi
+星期,xīngqī,tinh kỳ,tuần; thứ (星期一: thứ hai),hsk1 nhom07
+星期日,xīngqīrì,tinh kỳ nhật,Chủ nhật,hsk1 nhom07 moi
+星期天,xīngqītiān,tinh kỳ thiên,Chủ nhật (khẩu ngữ),hsk1 nhom07 moi
+今天,jīntiān,kim thiên,hôm nay,hsk1 nhom07
+明天,míngtiān,minh thiên,ngày mai,hsk1 nhom07
+昨天,zuótiān,tạc thiên,hôm qua,hsk1 nhom07
+今年,jīnnián,kim niên,năm nay,hsk1 nhom07 moi
+明年,míngnián,minh niên,sang năm,hsk1 nhom07 moi
+去年,qùnián,khứ niên,năm ngoái,hsk1 nhom07 moi
+早上,zǎoshang,tảo thượng,buổi sáng sớm,hsk1 nhom07 moi
+上午,shàngwǔ,thượng ngọ,buổi sáng,hsk1 nhom07
+中午,zhōngwǔ,trung ngọ,buổi trưa,hsk1 nhom07
+下午,xiàwǔ,hạ ngọ,buổi chiều,hsk1 nhom07
+晚上,wǎnshang,vãn thượng,buổi tối,hsk1 nhom07 moi
+白天,báitiān,bạch thiên,ban ngày,hsk1 nhom07 moi
+现在,xiànzài,hiện tại,bây giờ,hsk1 nhom07
+时间,shíjiān,thời gian,thời gian,hsk1 nhom07 moi
+时候,shíhou,thời hậu,"lúc, khi",hsk1 nhom07
+小时,xiǎoshí,tiểu thời,tiếng đồng hồ,hsk1 nhom07 moi
+点,diǎn,điểm,giờ (3点: 3 giờ),hsk1 nhom07
+分,fēn,phân,phút; điểm số,hsk1 nhom07 moi
+分钟,fēnzhōng,phân chung,phút (khoảng thời gian),hsk1 nhom07
+早,zǎo,tảo,sớm,hsk1 nhom07 moi
+晚,wǎn,vãn,muộn,hsk1 nhom07 moi
+商店,shāngdiàn,thương điếm,cửa hàng,hsk1 nhom08
+店,diàn,điếm,"tiệm, cửa hàng",hsk1 nhom08 moi
+超市,chāoshì,siêu thị,siêu thị,hsk1 nhom08 moi
+书店,shūdiàn,thư điếm,hiệu sách,hsk1 nhom08 moi
+饭店,fàndiàn,phạn điếm,nhà hàng; khách sạn,hsk1 nhom08
+电影院,diànyǐngyuàn,điện ảnh viện,rạp chiếu phim,hsk1 nhom08 moi
+房间,fángjiān,phòng gian,căn phòng,hsk1 nhom08 moi
+上,shàng,thượng,trên; lên,hsk1 nhom08
+下,xià,hạ,dưới; xuống; lần,hsk1 nhom08
+前,qián,tiền,trước,hsk1 nhom08 moi
+后,hòu,hậu,sau,hsk1 nhom08 moi
+里,lǐ,lý,trong,hsk1 nhom08
+外,wài,ngoại,ngoài,hsk1 nhom08 moi
+外边,wàibian,ngoại biên,bên ngoài,hsk1 nhom08 moi
+边,biān,biên,"bên, phía",hsk1 nhom08 moi
+车,chē,xa,xe,hsk1 nhom08 moi
+出租车,chūzūchē,xuất tô xa,taxi,hsk1 nhom08
+火车,huǒchē,hỏa xa,tàu hỏa,hsk1 nhom08 moi
+飞机,fēijī,phi cơ,máy bay,hsk1 nhom08
+开车,kāichē,khai xa,lái xe,hsk1 nhom08 moi
+吃,chī,ngật,ăn,hsk1 nhom09
+喝,hē,hát,uống,hsk1 nhom09
+饭,fàn,phạn,"cơm, bữa ăn",hsk1 nhom09 moi
+早饭,zǎofàn,tảo phạn,bữa sáng,hsk1 nhom09 moi
+午饭,wǔfàn,ngọ phạn,bữa trưa,hsk1 nhom09 moi
+晚饭,wǎnfàn,vãn phạn,bữa tối,hsk1 nhom09 moi
+做饭,zuò fàn,tố phạn,nấu cơm,hsk1 nhom09 moi
+米饭,mǐfàn,mễ phạn,cơm trắng,hsk1 nhom09
+面包,miànbāo,diện bao,bánh mì,hsk1 nhom09 moi
+面条儿,miàntiáor,diện điều nhi,mì sợi,hsk1 nhom09 moi
+包子,bāozi,bao tử,bánh bao,hsk1 nhom09 moi
+饺子,jiǎozi,giảo tử,sủi cảo,hsk1 nhom09 moi
+鸡蛋,jīdàn,kê đản,trứng gà,hsk1 nhom09 moi
+菜,cài,thái,rau; món ăn,hsk1 nhom09
+水果,shuǐguǒ,thủy quả,hoa quả,hsk1 nhom09
+苹果,píngguǒ,bình quả,táo,hsk1 nhom09
+水,shuǐ,thủy,nước,hsk1 nhom09
+茶,chá,trà,trà,hsk1 nhom09
+牛奶,niúnǎi,ngưu nãi,sữa bò,hsk1 nhom09 moi
+好吃,hǎochī,hảo ngật,ngon,hsk1 nhom09 moi
+东西,dōngxi,đông tây,"đồ vật, thứ",hsk1 nhom10
+桌子,zhuōzi,trác tử,bàn,hsk1 nhom10
+椅子,yǐzi,ỷ tử,ghế,hsk1 nhom10
+杯子,bēizi,bôi tử,"cốc, ly",hsk1 nhom10
+衣服,yīfu,y phục,quần áo,hsk1 nhom10
+钱,qián,tiền,tiền,hsk1 nhom10
+手机,shǒujī,thủ cơ,điện thoại di động,hsk1 nhom10 moi
+电话,diànhuà,điện thoại,điện thoại; cuộc gọi,hsk1 nhom10 moi
+打电话,dǎ diànhuà,đả điện thoại,gọi điện thoại,hsk1 nhom10
+电脑,diànnǎo,điện não,máy tính,hsk1 nhom10
+电视,diànshì,điện thị,ti vi,hsk1 nhom10
+电影,diànyǐng,điện ảnh,phim,hsk1 nhom10
+歌,gē,ca,bài hát,hsk1 nhom10 moi
+狗,gǒu,cẩu,chó,hsk1 nhom10
+猫,māo,miêu,mèo,hsk1 nhom10
+天气,tiānqì,thiên khí,thời tiết,hsk1 nhom10
+雨,yǔ,vũ,mưa,hsk1 nhom10 moi
+下雨,xià yǔ,hạ vũ,trời mưa,hsk1 nhom10
+雪,xuě,tuyết,tuyết,hsk1 nhom10 moi
+是,shì,thị,là,hsk1 nhom11
+有,yǒu,hữu,có,hsk1 nhom11
+没有,méiyǒu,một hữu,không có; chưa,hsk1 nhom11
+在,zài,tại,"ở, tại; đang",hsk1 nhom11
+来,lái,lai,"đến, lại",hsk1 nhom11
+去,qù,khứ,đi,hsk1 nhom11
+回,huí,hồi,về,hsk1 nhom11
+到,dào,đáo,"đến, tới",hsk1 nhom11 moi
+坐,zuò,tọa,"ngồi; đi (xe, tàu)",hsk1 nhom11
+住,zhù,trú,"ở, sống",hsk1 nhom11
+看,kàn,khán,"xem, nhìn, đọc",hsk1 nhom11
+看见,kànjiàn,khán kiến,nhìn thấy,hsk1 nhom11
+见,jiàn,kiến,"gặp, thấy",hsk1 nhom11 moi
+听,tīng,thính,nghe,hsk1 nhom11
+听见,tīngjiàn,thính kiến,nghe thấy,hsk1 nhom11 moi
+说,shuō,thuyết,nói,hsk1 nhom11
+说话,shuōhuà,thuyết thoại,nói chuyện,hsk1 nhom11 moi
+叫,jiào,khiếu,"gọi, tên là",hsk1 nhom11
+唱,chàng,xướng,hát,hsk1 nhom11 moi
+买,mǎi,mãi,mua,hsk1 nhom11
+卖,mài,mại,bán,hsk1 nhom11 moi
+给,gěi,cấp,"cho, đưa",hsk1 nhom11 moi
+找,zhǎo,trảo,tìm,hsk1 nhom11 moi
+穿,chuān,xuyên,"mặc, đi (giày)",hsk1 nhom11 moi
+开,kāi,khai,mở; lái; bật,hsk1 nhom11
+做,zuò,tố,làm,hsk1 nhom11
+玩,wán,ngoạn,chơi,hsk1 nhom11 moi
+起床,qǐchuáng,khởi sàng,thức dậy,hsk1 nhom11 moi
+睡,shuì,thụy,ngủ,hsk1 nhom11 moi
+睡觉,shuìjiào,thụy giác,đi ngủ,hsk1 nhom11
+休息,xiūxi,hưu tức,nghỉ ngơi,hsk1 nhom11 moi
+爱,ài,ái,"yêu, thích",hsk1 nhom11
+喜欢,xǐhuan,hỷ hoan,thích,hsk1 nhom11
+觉得,juéde,giác đắc,"cảm thấy, cho rằng",hsk1 nhom11 moi
+认识,rènshi,nhận thức,quen biết; nhận ra,hsk1 nhom11
+知道,zhīdào,tri đạo,biết,hsk1 nhom11 moi
+想,xiǎng,tưởng,muốn; nghĩ; nhớ,hsk1 nhom11
+要,yào,yếu,"muốn, cần; sẽ",hsk1 nhom11 moi
+不要,búyào,bất yếu,đừng,hsk1 nhom11 moi
+会,huì,hội,biết (làm gì); sẽ,hsk1 nhom11
+能,néng,năng,có thể (khả năng),hsk1 nhom11
+可以,kěyǐ,khả dĩ,"có thể, được phép",hsk1 nhom11 moi
+大,dà,đại,"to, lớn",hsk1 nhom12
+小,xiǎo,tiểu,"nhỏ, bé",hsk1 nhom12
+多,duō,đa,nhiều; bao nhiêu (多大),hsk1 nhom12
+少,shǎo,thiểu,ít; thiếu,hsk1 nhom12
+好,hǎo,hảo,"tốt, khỏe, được",hsk1 nhom12
+新,xīn,tân,mới,hsk1 nhom12 moi
+对,duì,đối,đúng; đối với,hsk1 nhom12 moi
+冷,lěng,lãnh,lạnh,hsk1 nhom12
+热,rè,nhiệt,nóng,hsk1 nhom12
+忙,máng,mang,bận,hsk1 nhom12 moi
+贵,guì,quý,đắt,hsk1 nhom12 moi
+便宜,piányi,tiện nghi,rẻ,hsk1 nhom12 moi
+漂亮,piàoliang,phiêu lượng,xinh đẹp,hsk1 nhom12
+高兴,gāoxìng,cao hứng,vui,hsk1 nhom12
+好看,hǎokàn,hảo khán,"đẹp; hay (phim, sách)",hsk1 nhom12 moi
+好听,hǎotīng,hảo thính,"hay, êm tai",hsk1 nhom12 moi
+好玩儿,hǎowánr,hảo ngoạn nhi,"vui, thú vị",hsk1 nhom12 moi
+不,bù,bất,không,hsk1 nhom13
+很,hěn,hẫn,rất,hsk1 nhom13
+太,tài,thái,"quá, lắm (太…了)",hsk1 nhom13
+真,zhēn,chân,thật là,hsk1 nhom13 moi
+非常,fēicháng,phi thường,vô cùng,hsk1 nhom13 moi
+有点儿,yǒudiǎnr,hữu điểm nhi,"hơi (thường ý chê, đứng trước tính từ)",hsk1 nhom13 moi
+都,dōu,đô,đều,hsk1 nhom13
+也,yě,dã,cũng,hsk1 nhom13 moi
+还,hái,hoàn,"vẫn, còn",hsk1 nhom13 moi
+再,zài,tái,"lại, nữa (chưa xảy ra)",hsk1 nhom13 moi
+正在,zhèngzài,chính tại,đang,hsk1 nhom13 moi
+和,hé,hòa,"và, với",hsk1 nhom13
+的,de,đích,của; nối định ngữ với danh từ,hsk1 nhom13
+了,le,liễu,"rồi (hoàn thành, thay đổi)",hsk1 nhom13
+吗,ma,ma,trợ từ câu hỏi có/không,hsk1 nhom13
+呢,ne,ni,thì sao?; đang,hsk1 nhom13
+吧,ba,ba,"nhé, đi; chắc là",hsk1 nhom13 moi
+什么,shénme,thập ma,cái gì,hsk1 nhom14
+谁,shéi/shuí,thùy,ai,hsk1 nhom14
+哪,nǎ,na,nào,hsk1 nhom14
+哪个,nǎge,na cá,cái nào,hsk1 nhom14 moi
+哪里,nǎlǐ,na lý,ở đâu,hsk1 nhom14 moi
+哪儿,nǎr,na nhi,ở đâu (khẩu ngữ),hsk1 nhom14
+哪些,nǎxiē,na ta,những cái nào,hsk1 nhom14 moi
+几,jǐ,kỷ,mấy (số nhỏ),hsk1 nhom14
+多少,duōshao,đa thiểu,bao nhiêu,hsk1 nhom14
+怎么,zěnme,chẩm ma,"thế nào, làm sao",hsk1 nhom14
+怎么样,zěnmeyàng,chẩm ma dạng,"như thế nào, thấy sao",hsk1 nhom14
+这,zhè,giá,"này, đây",hsk1 nhom15
+这个,zhège,giá cá,cái này,hsk1 nhom15 moi
+这里,zhèlǐ,giá lý,ở đây,hsk1 nhom15 moi
+这儿,zhèr,giá nhi,ở đây (khẩu ngữ),hsk1 nhom15 moi
+这边,zhèbiān,giá biên,bên này,hsk1 nhom15 moi
+这些,zhèxiē,giá ta,những cái này,hsk1 nhom15 moi
+那,nà,na,"kia, đó",hsk1 nhom15
+那个,nàge,na cá,cái kia,hsk1 nhom15 moi
+那里,nàlǐ,na lý,"ở kia, ở đó",hsk1 nhom15 moi
+那儿,nàr,na nhi,ở kia (khẩu ngữ),hsk1 nhom15 moi
+那边,nàbiān,na biên,bên kia,hsk1 nhom15 moi
+那些,nàxiē,na ta,những cái kia,hsk1 nhom15 moi
+有的,yǒude,hữu đích,"có cái, có người",hsk1 nhom15 moi
+有些,yǒuxiē,hữu ta,có một số,hsk1 nhom15 moi
