@@ -44,7 +44,7 @@
 | Hack Não IELTS quyển 1 | Tuần 9–24 | Từ vựng bổ trợ, 4 từ/ngày |
 | Hack Não IELTS quyển 2 | Sau khi đạt 750 | Để dành, không chèn vào lộ trình này |
 | SuperChinese Plus | Tuần 1 | Nguồn học chính, khoảng 3 unit/tuần |
-| Danh sách từ HSK 3.0 ([300 từ HSK 1](HSK1-300-TU.md), [200 từ HSK 2](HSK2-200-TU.md)) + Anki | Tuần 1 | Thước đo tiến độ thật |
+| Danh sách từ HSK 3.0 ([300 từ HSK 1](HSK1-300-TU.md), [200 từ HSK 2](HSK2-200-TU.md), [500 từ HSK 3](HSK3-500-TU.md)) + Anki | Tuần 1 | Thước đo tiến độ thật |
 
 - **Vì sao gác quyển 2:** Hack Não IELTS thiên học thuật, còn TOEIC toàn ngữ cảnh văn phòng (hợp đồng, giao hàng, tuyển dụng, lịch họp). Ít giờ thì ưu tiên từ sai trong đề TOEIC.
 - Nếu kệ sách chưa có, mua thêm đúng 2 thứ: một cuốn **từ vựng TOEIC theo chủ đề** (kiểu *600 Essential Words for the TOEIC*) và một bộ **đề ETS** bản mới.

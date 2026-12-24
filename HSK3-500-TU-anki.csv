@@ -1,0 +1,504 @@
+#separator:Comma
+#html:false
+#columns:Chữ,Pinyin,Hán Việt,Nghĩa,Tags
+#tags column:5
+把,bǎ,bả,"đưa tân ngữ lên trước động từ (把门关上); cái (ghế, ô)",hsk3 tuan14
+搬,bān,ban,"chuyển, khiêng",hsk3 tuan14
+搬家,bānjiā,ban gia,chuyển nhà,hsk3 tuan14
+房子,fángzi,phòng tử,căn nhà,hsk3 tuan14 chuquen
+屋子,wūzi,ốc tử,gian phòng,hsk3 tuan14
+卫生间,wèishēngjiān,vệ sinh gian,nhà vệ sinh,hsk3 tuan14
+灯,dēng,đăng,đèn,hsk3 tuan14
+电梯,diàntī,điện thê,thang máy,hsk3 tuan14
+楼梯,lóutī,lâu thê,cầu thang,hsk3 tuan14
+空调,kōngtiáo,không điều,điều hòa,hsk3 tuan14
+冰箱,bīngxiāng,băng tương,tủ lạnh,hsk3 tuan14
+洗衣机,xǐyījī,tẩy y cơ,máy giặt,hsk3 tuan14 chuquen
+沙发,shāfā,sa phát,ghế sofa,hsk3 tuan14
+箱子,xiāngzi,tương tử,"vali, thùng",hsk3 tuan14
+瓶子,píngzi,bình tử,"chai, lọ",hsk3 tuan14
+盘子,pánzi,bàn tử,đĩa,hsk3 tuan14
+碗,wǎn,oản,bát,hsk3 tuan14
+筷子,kuàizi,khoái tử,đũa,hsk3 tuan14
+勺子,sháozi,chước tử,thìa,hsk3 tuan14
+打扫,dǎsǎo,đả tảo,quét dọn,hsk3 tuan14
+扫,sǎo,tảo,quét,hsk3 tuan14
+刷,shuā,xoát,"chải, cọ; quẹt (thẻ)",hsk3 tuan14
+洗澡,xǐzǎo,tẩy táo,tắm,hsk3 tuan14
+干净,gānjìng,can tịnh,sạch sẽ,hsk3 tuan14
+脏,zāng,tảng,bẩn,hsk3 tuan14
+放,fàng,phóng,"đặt, để; thả",hsk3 tuan14
+关,guān,quan,"đóng, tắt",hsk3 tuan14 chuquen
+收,shōu,thu,"nhận; thu, cất",hsk3 tuan14
+邻居,línjū,lân cư,hàng xóm,hsk3 tuan14
+小区,xiǎoqū,tiểu khu,khu dân cư,hsk3 tuan14
+被,bèi,bị,"bị, được (câu bị động)",hsk3 tuan15
+脸,liǎn,kiểm,mặt,hsk3 tuan15
+头发,tóufa,đầu phát,tóc,hsk3 tuan15
+耳朵,ěrduo,nhĩ đóa,tai,hsk3 tuan15
+嘴,zuǐ,chủy,miệng,hsk3 tuan15
+牙,yá,nha,răng,hsk3 tuan15
+牙刷,yáshuā,nha xoát,bàn chải đánh răng,hsk3 tuan15
+脚,jiǎo,cước,bàn chân,hsk3 tuan15
+腿,tuǐ,thoái,"chân, đùi",hsk3 tuan15
+病人,bìngrén,bệnh nhân,bệnh nhân,hsk3 tuan15 chuquen
+感冒,gǎnmào,cảm mạo,cảm cúm; bị cảm,hsk3 tuan15
+发烧,fāshāo,phát thiêu,sốt,hsk3 tuan15
+出院,chūyuàn,xuất viện,xuất viện,hsk3 tuan15 chuquen
+住院,zhùyuàn,trú viện,nằm viện,hsk3 tuan15 chuquen
+健康,jiànkāng,kiện khang,khỏe mạnh,hsk3 tuan15
+检查,jiǎnchá,kiểm tra,"kiểm tra, khám",hsk3 tuan15
+胖,pàng,bàn,béo,hsk3 tuan15
+瘦,shòu,sấu,gầy,hsk3 tuan15
+矮,ǎi,ải,"thấp, lùn",hsk3 tuan15
+身高,shēngāo,thân cao,chiều cao,hsk3 tuan15 chuquen
+饿,è,ngạ,đói,hsk3 tuan15
+渴,kě,khát,khát,hsk3 tuan15
+饱,bǎo,bão,no,hsk3 tuan15
+哭,kū,khốc,khóc,hsk3 tuan15
+生气,shēngqì,sinh khí,tức giận,hsk3 tuan15 chuquen
+难过,nánguò,nan quá,buồn,hsk3 tuan15
+害怕,hàipà,hại phạ,sợ hãi,hsk3 tuan15
+怕,pà,phạ,sợ,hsk3 tuan15
+担心,dānxīn,đảm tâm,lo lắng,hsk3 tuan15
+丢,diū,đâu,làm mất; vứt,hsk3 tuan15
+越,yuè,việt,càng (越…越…),hsk3 tuan16
+变,biàn,biến,"thay đổi, trở nên",hsk3 tuan16
+变化,biànhuà,biến hóa,sự thay đổi; thay đổi,hsk3 tuan16
+变成,biànchéng,biến thành,trở thành,hsk3 tuan16
+更,gèng,cánh,"càng, hơn nữa",hsk3 tuan16
+春天,chūntiān,xuân thiên,mùa xuân,hsk3 tuan16
+夏天,xiàtiān,hạ thiên,mùa hè,hsk3 tuan16
+秋天,qiūtiān,thu thiên,mùa thu,hsk3 tuan16
+冬天,dōngtiān,đông thiên,mùa đông,hsk3 tuan16
+四季,sìjì,tứ quý,bốn mùa,hsk3 tuan16
+季,jì,quý,mùa; quý,hsk3 tuan16
+季节,jìjié,quý tiết,mùa,hsk3 tuan16
+太阳,tàiyáng,thái dương,mặt trời,hsk3 tuan16
+月亮,yuèliang,nguyệt lượng,mặt trăng,hsk3 tuan16 chuquen
+风,fēng,phong,gió,hsk3 tuan16
+刮,guā,quát,thổi (gió),hsk3 tuan16
+冰,bīng,băng,"băng, đá",hsk3 tuan16
+凉快,liángkuai,lương khoái,mát mẻ,hsk3 tuan16
+山,shān,sơn,núi,hsk3 tuan16
+河,hé,hà,sông,hsk3 tuan16
+海,hǎi,hải,biển,hsk3 tuan16
+树,shù,thụ,cây,hsk3 tuan16
+草,cǎo,thảo,cỏ,hsk3 tuan16
+草地,cǎodì,thảo địa,bãi cỏ,hsk3 tuan16
+开花,kāihuā,khai hoa,nở hoa,hsk3 tuan16 chuquen
+环境,huánjìng,hoàn cảnh,môi trường,hsk3 tuan16
+动物,dòngwù,động vật,động vật,hsk3 tuan16
+马,mǎ,mã,ngựa,hsk3 tuan16
+牛,niú,ngưu,"bò, trâu",hsk3 tuan16 chuquen
+羊,yáng,dương,"cừu, dê",hsk3 tuan16
+东,dōng,đông,đông,hsk3 tuan17 chuquen
+南,nán,nam,nam,hsk3 tuan17
+西,xī,tây,tây,hsk3 tuan17 chuquen
+北,běi,bắc,bắc,hsk3 tuan17
+东北,dōngběi,đông bắc,đông bắc,hsk3 tuan17
+东南,dōngnán,đông nam,đông nam,hsk3 tuan17
+西北,xīběi,tây bắc,tây bắc,hsk3 tuan17
+西南,xīnán,tây nam,tây nam,hsk3 tuan17
+方向,fāngxiàng,phương hướng,phương hướng,hsk3 tuan17
+附近,fùjìn,phụ cận,"gần đây, lân cận",hsk3 tuan17
+中间,zhōngjiān,trung gian,ở giữa,hsk3 tuan17 chuquen
+路口,lùkǒu,lộ khẩu,"giao lộ, ngã tư",hsk3 tuan17 chuquen
+路边,lùbiān,lộ biên,ven đường,hsk3 tuan17 chuquen
+马路,mǎlù,mã lộ,đường cái,hsk3 tuan17
+街,jiē,nhai,phố,hsk3 tuan17
+城市,chéngshì,thành thị,thành phố,hsk3 tuan17
+地方,dìfang,địa phương,"nơi, chỗ",hsk3 tuan17
+地点,dìdiǎn,địa điểm,địa điểm,hsk3 tuan17 chuquen
+地图,dìtú,địa đồ,bản đồ,hsk3 tuan17
+高铁,gāotiě,cao thiết,tàu cao tốc,hsk3 tuan17 chuquen
+汽车,qìchē,khí xa,ô tô,hsk3 tuan17
+自行车,zìxíngchē,tự hành xa,xe đạp,hsk3 tuan17
+骑,qí,kỵ,"cưỡi, đi (xe đạp, xe máy)",hsk3 tuan17
+辆,liàng,lượng,chiếc (xe),hsk3 tuan17
+船,chuán,thuyền,"thuyền, tàu",hsk3 tuan17
+红绿灯,hóng-lǜdēng,hồng lục đăng,đèn giao thông,hsk3 tuan17
+司机,sījī,tư cơ,tài xế,hsk3 tuan17 chuquen
+爬,pá,ba,"leo, trèo; bò",hsk3 tuan17
+离开,líkāi,ly khai,rời khỏi,hsk3 tuan17 chuquen
+向,xiàng,hướng,"về phía, hướng tới",hsk3 tuan17
+年级,niánjí,niên cấp,"khối lớp, năm thứ (mấy)",hsk3 tuan18
+班级,bānjí,ban cấp,lớp,hsk3 tuan18
+校长,xiàozhǎng,hiệu trưởng,hiệu trưởng,hsk3 tuan18 chuquen
+校园,xiàoyuán,hiệu viên,khuôn viên trường,hsk3 tuan18
+初中,chūzhōng,sơ trung,trường cấp 2,hsk3 tuan18
+数学,shùxué,số học,môn toán,hsk3 tuan18
+历史,lìshǐ,lịch sử,lịch sử,hsk3 tuan18
+体育,tǐyù,thể dục,"thể dục, thể thao",hsk3 tuan18
+课本,kèběn,khóa bản,sách giáo khoa,hsk3 tuan18 chuquen
+课文,kèwén,khóa văn,bài khóa,hsk3 tuan18 chuquen
+作业,zuòyè,tác nghiệp,bài tập về nhà,hsk3 tuan18
+词典,cídiǎn,từ điển,từ điển (tra từ),hsk3 tuan18
+字典,zìdiǎn,tự điển,tự điển (tra chữ),hsk3 tuan18
+铅笔,qiānbǐ,duyên bút,bút chì,hsk3 tuan18
+笔记,bǐjì,bút ký,ghi chép,hsk3 tuan18 chuquen
+笔记本,bǐjìběn,bút ký bản,sổ tay; laptop,hsk3 tuan18 chuquen
+黑板,hēibǎn,hắc bản,bảng đen,hsk3 tuan18
+句子,jùzi,cú tử,câu,hsk3 tuan18
+句,jù,cú,câu (lượng từ),hsk3 tuan18
+段,duàn,đoạn,"đoạn, khúc",hsk3 tuan18
+页,yè,hiệt,trang,hsk3 tuan18
+练习,liànxí,luyện tập,luyện tập; bài tập,hsk3 tuan18
+练,liàn,luyện,luyện,hsk3 tuan18
+复习,fùxí,phục tập,ôn tập,hsk3 tuan18
+成绩,chéngjì,thành tích,"thành tích, điểm số",hsk3 tuan18
+努力,nǔlì,nỗ lực,"cố gắng, chăm chỉ",hsk3 tuan18
+认真,rènzhēn,nhận chân,"nghiêm túc, chăm chú",hsk3 tuan18 chuquen
+难题,nántí,nan đề,"bài khó, vấn đề khó",hsk3 tuan18
+难,nán,nan,khó,hsk3 tuan18
+容易,róngyì,dung dị,dễ,hsk3 tuan18
+除了,chúle,trừ liễu,"ngoài, trừ (除了…以外)",hsk3 tuan19
+以外,yǐwài,dĩ ngoại,"ngoài ra, bên ngoài",hsk3 tuan19 chuquen
+菜单,càidān,thái đơn,thực đơn,hsk3 tuan19
+蛋糕,dàngāo,đản cao,"bánh ngọt, bánh kem",hsk3 tuan19
+糖,táng,đường,đường; kẹo,hsk3 tuan19
+鸡,jī,kê,gà,hsk3 tuan19 chuquen
+香蕉,xiāngjiāo,hương tiêu,chuối,hsk3 tuan19
+西瓜,xīguā,tây qua,dưa hấu,hsk3 tuan19
+方便面,fāngbiànmiàn,phương tiện diện,mì ăn liền,hsk3 tuan19
+冰激凌,bīngjīlíng,băng kích lăng,kem,hsk3 tuan19
+啤酒,píjiǔ,ti tửu,bia,hsk3 tuan19
+酒,jiǔ,tửu,rượu,hsk3 tuan19 chuquen
+饮料,yǐnliào,ẩm liệu,đồ uống,hsk3 tuan19
+矿泉水,kuàngquánshuǐ,khoáng tuyền thủy,nước khoáng,hsk3 tuan19
+外卖,wàimài,ngoại mại,"đồ ăn giao tận nơi, mang về",hsk3 tuan19 chuquen
+尝,cháng,thường,"nếm, thử",hsk3 tuan19
+甜,tián,điềm,ngọt,hsk3 tuan19
+新鲜,xīnxiān,tân tiên,tươi,hsk3 tuan19
+请客,qǐngkè,thỉnh khách,"mời khách, đãi",hsk3 tuan19 chuquen
+斤,jīn,cân,cân Trung Quốc (nửa kg),hsk3 tuan19
+公斤,gōngjīn,công cân,ki-lô-gam,hsk3 tuan19
+毛,máo,mao,"hào (0,1 tệ, khẩu ngữ)",hsk3 tuan19
+角,jiǎo,giác,"hào (0,1 tệ, văn viết)",hsk3 tuan19
+卡,kǎ,ca,thẻ,hsk3 tuan19
+信用卡,xìnyòngkǎ,tín dụng ca,thẻ tín dụng,hsk3 tuan19
+银行,yínháng,ngân hàng,ngân hàng,hsk3 tuan19
+银行卡,yínhángkǎ,ngân hàng ca,thẻ ngân hàng,hsk3 tuan19
+换,huàn,hoán,"đổi, thay",hsk3 tuan19
+选,xuǎn,tuyển,chọn,hsk3 tuan19
+选择,xuǎnzé,tuyển trạch,lựa chọn,hsk3 tuan19
+一边,yìbiān,nhất biên,vừa (一边…一边…),hsk3 tuan20 chuquen
+音乐,yīnyuè,âm nhạc,âm nhạc,hsk3 tuan20
+节目,jiémù,tiết mục,"chương trình, tiết mục",hsk3 tuan20
+表演,biǎoyǎn,biểu diễn,biểu diễn,hsk3 tuan20
+游戏,yóuxì,du hí,trò chơi,hsk3 tuan20
+比赛,bǐsài,tỉ tái,thi đấu; trận đấu,hsk3 tuan20
+参加,cānjiā,tham gia,tham gia,hsk3 tuan20
+运动会,yùndònghuì,vận động hội,hội thao,hsk3 tuan20 chuquen
+运动员,yùndòngyuán,vận động viên,vận động viên,hsk3 tuan20
+球场,qiúchǎng,cầu trường,sân bóng,hsk3 tuan20 chuquen
+网球,wǎngqiú,võng cầu,quần vợt,hsk3 tuan20 chuquen
+羽毛球,yǔmáoqiú,vũ mao cầu,cầu lông,hsk3 tuan20
+体育馆,tǐyùguǎn,thể dục quán,nhà thi đấu,hsk3 tuan20
+锻炼,duànliàn,đoán luyện,"rèn luyện, tập thể dục",hsk3 tuan20
+跳,tiào,khiêu,nhảy,hsk3 tuan20 chuquen
+动物园,dòngwùyuán,động vật viên,sở thú,hsk3 tuan20
+公园,gōngyuán,công viên,công viên,hsk3 tuan20
+花园,huāyuán,hoa viên,vườn hoa,hsk3 tuan20
+大熊猫,dàxióngmāo,đại hùng miêu,gấu trúc,hsk3 tuan20
+感兴趣,gǎn xìngqù,cảm hứng thú,có hứng thú (对…感兴趣),hsk3 tuan20
+兴趣,xìngqù,hứng thú,"hứng thú, sở thích",hsk3 tuan20
+画家,huàjiā,họa gia,họa sĩ,hsk3 tuan20 chuquen
+故事,gùshi,cố sự,câu chuyện,hsk3 tuan20
+新闻,xīnwén,tân văn,tin tức,hsk3 tuan20
+图书馆,túshūguǎn,đồ thư quán,thư viện,hsk3 tuan20
+电子书,diànzǐshū,điện tử thư,sách điện tử,hsk3 tuan20 chuquen
+聊天儿,liáotiānr,liêu thiên nhi,tán gẫu,hsk3 tuan20
+聊,liáo,liêu,trò chuyện,hsk3 tuan20
+晚会,wǎnhuì,vãn hội,"dạ hội, đêm liên hoan",hsk3 tuan20 chuquen
+拍照,pāizhào,phách chiếu,chụp ảnh,hsk3 tuan20
+如果,rúguǒ,như quả,nếu,hsk3 tuan21
+的话,dehuà,đích thoại,nếu (đặt cuối vế: …的话),hsk3 tuan21 chuquen
+只要,zhǐyào,chỉ yếu,chỉ cần (只要…就),hsk3 tuan21 chuquen
+只有,zhǐyǒu,chỉ hữu,chỉ có (只有…才),hsk3 tuan21 chuquen
+只 (phó từ),zhǐ,chỉ,chỉ,hsk3 tuan21 chuquen
+只是,zhǐshì,chỉ thị,chỉ là; có điều,hsk3 tuan21 chuquen
+只能,zhǐ néng,chỉ năng,"chỉ có thể, đành",hsk3 tuan21 chuquen
+不但,búdàn,bất đãn,không những (不但…而且),hsk3 tuan21 chuquen
+而且,érqiě,nhi thả,"mà còn, hơn nữa",hsk3 tuan21
+可是,kěshì,khả thị,nhưng,hsk3 tuan21 chuquen
+可,kě,khả,nhưng (ngắn gọn),hsk3 tuan21 chuquen
+或,huò,hoặc,hoặc (văn viết),hsk3 tuan21
+或者,huòzhě,hoặc giả,hoặc (câu kể),hsk3 tuan21
+为了,wèile,vị liễu,"để, vì (mục đích)",hsk3 tuan21 chuquen
+为,wèi,vị,"vì, cho",hsk3 tuan21 chuquen
+关于,guānyú,quan vu,"về, liên quan đến",hsk3 tuan21
+根据,gēnjù,căn cứ,"căn cứ vào, dựa theo",hsk3 tuan21
+比如,bǐrú,tỉ như,ví dụ như,hsk3 tuan21
+其实,qíshí,kỳ thực,thực ra,hsk3 tuan21
+当然,dāngrán,đương nhiên,đương nhiên,hsk3 tuan21
+必须,bìxū,tất tu,bắt buộc phải,hsk3 tuan21
+应该,yīnggāi,ưng cai,"nên, phải",hsk3 tuan21
+该,gāi,cai,nên; đến lượt,hsk3 tuan21
+得 (我得走了),děi,đắc,"phải, cần phải",hsk3 tuan21 chuquen
+需要,xūyào,nhu yếu,cần; nhu cầu,hsk3 tuan21
+要求,yāoqiú,yêu cầu,yêu cầu,hsk3 tuan21
+一定,yídìng,nhất định,"nhất định, chắc chắn",hsk3 tuan21
+才,cái,tài,"mới (chỉ sự muộn, ít)",hsk3 tuan21
+几乎,jīhū,cơ hồ,hầu như,hsk3 tuan21
+特别,tèbié,đặc biệt,"đặc biệt, vô cùng",hsk3 tuan21
+先,xiān,tiên,"trước, trước tiên",hsk3 tuan22 chuquen
+然后,ránhòu,nhiên hậu,sau đó,hsk3 tuan22 chuquen
+又,yòu,hựu,lại (đã xảy ra); vừa (又…又…),hsk3 tuan22
+后来,hòulái,hậu lai,về sau (chuyện quá khứ),hsk3 tuan22 chuquen
+最后,zuìhòu,tối hậu,cuối cùng,hsk3 tuan22 chuquen
+以前,yǐqián,dĩ tiền,"trước đây, trước khi",hsk3 tuan22 chuquen
+以后,yǐhòu,dĩ hậu,"sau này, sau khi",hsk3 tuan22 chuquen
+刚,gāng,cương,vừa mới,hsk3 tuan22
+刚才,gāngcái,cương tài,vừa nãy,hsk3 tuan22
+刚刚,gānggāng,cương cương,vừa mới,hsk3 tuan22
+马上,mǎshàng,mã thượng,ngay lập tức,hsk3 tuan22
+突然,tūrán,đột nhiên,"đột nhiên, bất ngờ",hsk3 tuan22
+终于,zhōngyú,chung vu,cuối cùng cũng,hsk3 tuan22
+一直,yìzhí,nhất trực,"luôn, suốt; thẳng",hsk3 tuan22
+总是,zǒngshì,tổng thị,lúc nào cũng,hsk3 tuan22
+总,zǒng,tổng,luôn luôn,hsk3 tuan22
+常,cháng,thường,thường,hsk3 tuan22 chuquen
+常常,chángcháng,thường thường,thường xuyên,hsk3 tuan22 chuquen
+平时,píngshí,bình thời,ngày thường,hsk3 tuan22
+周末,zhōumò,chu mạt,cuối tuần,hsk3 tuan22
+节日,jiérì,tiết nhật,ngày lễ,hsk3 tuan22
+节,jié,tiết,"lễ, Tết; tiết (học)",hsk3 tuan22
+前天,qiántiān,tiền thiên,hôm kia,hsk3 tuan22 chuquen
+后天,hòutiān,hậu thiên,ngày kia,hsk3 tuan22 chuquen
+前年,qiánnián,tiền niên,năm kia,hsk3 tuan22 chuquen
+后年,hòunián,hậu niên,năm sau nữa,hsk3 tuan22 chuquen
+新年,xīnnián,tân niên,năm mới,hsk3 tuan22 chuquen
+久,jiǔ,cửu,lâu,hsk3 tuan22
+好久,hǎojiǔ,hảo cửu,rất lâu,hsk3 tuan22
+不久,bùjiǔ,bất cửu,không lâu,hsk3 tuan22
+阿姨,āyí,a di,"cô, dì",hsk3 tuan23
+叔叔,shūshu,thúc thúc,chú,hsk3 tuan23
+爱人,àiren,ái nhân,"vợ, chồng",hsk3 tuan23 chuquen
+夫妻,fūqī,phu thê,vợ chồng,hsk3 tuan23 chuquen
+姐妹,jiěmèi,thư muội (tỷ muội),chị em gái,hsk3 tuan23 chuquen
+同事,tóngshì,đồng sự,đồng nghiệp,hsk3 tuan23 chuquen
+客人,kèrén,khách nhân,khách,hsk3 tuan23 chuquen
+老人,lǎorén,lão nhân,người già,hsk3 tuan23 chuquen
+大人,dàren,đại nhân,người lớn,hsk3 tuan23 chuquen
+男人,nánrén,nam nhân,đàn ông,hsk3 tuan23 chuquen
+女人,nǚrén,nữ nhân,phụ nữ,hsk3 tuan23 chuquen
+男生,nánshēng,nam sinh,"bạn nam, nam sinh",hsk3 tuan23 chuquen
+女生,nǚshēng,nữ sinh,"bạn nữ, nữ sinh",hsk3 tuan23 chuquen
+名人,míngrén,danh nhân,người nổi tiếng,hsk3 tuan23 chuquen
+游客,yóukè,du khách,khách du lịch,hsk3 tuan23 chuquen
+留学生,liúxuéshēng,lưu học sinh,du học sinh,hsk3 tuan23
+别人,biérén,biệt nhân,người khác,hsk3 tuan23 chuquen
+咱们,zánmen,ta môn,chúng ta (gồm cả người nghe),hsk3 tuan23
+老,lǎo,lão,"già, cũ; tiền tố (老王)",hsk3 tuan23 chuquen
+年轻,niánqīng,niên khinh,trẻ,hsk3 tuan23
+聪明,cōngmíng,thông minh,thông minh,hsk3 tuan23
+可爱,kě'ài,khả ái,đáng yêu,hsk3 tuan23 chuquen
+热情,rèqíng,nhiệt tình,nhiệt tình,hsk3 tuan23 chuquen
+认得,rènde,nhận đắc,"nhận ra, quen",hsk3 tuan23 chuquen
+见面,jiànmiàn,kiến diện,gặp mặt,hsk3 tuan23 chuquen
+遇到,yùdào,ngộ đáo,"gặp phải, bắt gặp",hsk3 tuan23
+遇见,yùjiàn,ngộ kiến,tình cờ gặp,hsk3 tuan23
+关系,guānxì,quan hệ,mối quan hệ,hsk3 tuan23 chuquen
+结婚,jiéhūn,kết hôn,kết hôn,hsk3 tuan23
+帮助,bāngzhù,bang trợ,giúp đỡ,hsk3 tuan23
+衬衫,chènshān,sấn sam,áo sơ mi,hsk3 tuan24
+裙子,qúnzi,quần tử,váy,hsk3 tuan24
+短裤,duǎnkù,đoản khố,quần đùi,hsk3 tuan24
+大衣,dàyī,đại y,áo khoác dài,hsk3 tuan24 chuquen
+上衣,shàngyī,thượng y,áo (mặc trên),hsk3 tuan24 chuquen
+雨衣,yǔyī,vũ y,áo mưa,hsk3 tuan24 chuquen
+鞋,xié,hài,giày,hsk3 tuan24
+伞,sǎn,tán,ô,hsk3 tuan24
+双,shuāng,song,đôi,hsk3 tuan24
+张,zhāng,trương,"tờ, tấm; cái (bàn, giường)",hsk3 tuan24
+蓝,lán,lam,xanh dương,hsk3 tuan24
+黄色,huángsè,hoàng sắc,màu vàng,hsk3 tuan24
+旧,jiù,cựu,cũ,hsk3 tuan24
+短,duǎn,đoản,ngắn,hsk3 tuan24
+合适,héshì,hợp thích,"vừa, phù hợp",hsk3 tuan24
+一样,yíyàng,nhất dạng,giống nhau (跟…一样),hsk3 tuan24 chuquen
+像,xiàng,tượng,"giống, như",hsk3 tuan24
+比较,bǐjiào,tỉ giảo,"khá, tương đối; so sánh",hsk3 tuan24
+大小,dàxiǎo,đại tiểu,kích cỡ,hsk3 tuan24 chuquen
+试,shì,thí,thử,hsk3 tuan24 chuquen
+办,bàn,biện,"làm, giải quyết",hsk3 tuan25
+办法,bànfǎ,biện pháp,"cách, biện pháp",hsk3 tuan25
+办公室,bàngōngshì,biện công thất,văn phòng,hsk3 tuan25
+会议,huìyì,hội nghị,"hội nghị, cuộc họp",hsk3 tuan25
+会 (danh từ),huì,hội,cuộc họp,hsk3 tuan25 chuquen
+开会,kāihuì,khai hội,họp,hsk3 tuan25 chuquen
+经理,jīnglǐ,kinh lý,"giám đốc, quản lý",hsk3 tuan25
+工作日,gōngzuòrì,công tác nhật,ngày làm việc,hsk3 tuan25 chuquen
+完成,wánchéng,hoàn thành,hoàn thành,hsk3 tuan25
+决定,juédìng,quyết định,quyết định,hsk3 tuan25
+解决,jiějué,giải quyết,giải quyết,hsk3 tuan25
+影响,yǐngxiǎng,ảnh hưởng,ảnh hưởng,hsk3 tuan25
+水平,shuǐpíng,thủy bình,trình độ,hsk3 tuan25
+提高,tígāo,đề cao,nâng cao,hsk3 tuan25
+发展,fāzhǎn,phát triển,phát triển,hsk3 tuan25
+重要,zhòngyào,trọng yếu,quan trọng,hsk3 tuan25
+主要,zhǔyào,chủ yếu,chủ yếu,hsk3 tuan25
+简单,jiǎndān,giản đơn,đơn giản,hsk3 tuan25
+邮件,yóujiàn,bưu kiện,"email, thư từ",hsk3 tuan25
+邮箱,yóuxiāng,bưu tương,hộp thư,hsk3 tuan25
+网站,wǎngzhàn,võng trạm,trang web,hsk3 tuan25 chuquen
+号码,hàomǎ,hiệu mã,"số (điện thoại, phòng…)",hsk3 tuan25
+开机,kāijī,khai cơ,bật máy,hsk3 tuan25 chuquen
+关机,guānjī,quan cơ,tắt máy,hsk3 tuan25 chuquen
+耳机,ěrjī,nhĩ cơ,tai nghe,hsk3 tuan25
+电,diàn,điện,điện,hsk3 tuan25 chuquen
+纸,zhǐ,chỉ,giấy,hsk3 tuan25
+报纸,bàozhǐ,báo chỉ,báo giấy,hsk3 tuan25
+封,fēng,phong,"lá, bức (thư)",hsk3 tuan25
+信,xìn,tín,thư; tin,hsk3 tuan25
+名单,míngdān,danh đơn,danh sách,hsk3 tuan25
+查,chá,tra,"tra, kiểm tra",hsk3 tuan25
+接,jiē,tiếp,đón; nghe (điện thoại),hsk3 tuan25
+发,fā,phát,"gửi, phát",hsk3 tuan25
+收到,shōudào,thu đáo,nhận được,hsk3 tuan25
+受,shòu,thụ,"chịu, nhận",hsk3 tuan25
+受到,shòudào,thụ đáo,"chịu, nhận được (ảnh hưởng, hoan nghênh)",hsk3 tuan25
+有关,yǒuguān,hữu quan,có liên quan,hsk3 tuan25 chuquen
+请假,qǐngjià,thỉnh giả,xin nghỉ,hsk3 tuan25
+放假,fàngjià,phóng giả,"được nghỉ (lễ, hè)",hsk3 tuan25
+假期,jiàqī,giả kỳ,kỳ nghỉ,hsk3 tuan25
+休假,xiūjià,hưu giả,nghỉ phép,hsk3 tuan25
+机会,jīhuì,cơ hội,cơ hội,hsk3 tuan25 chuquen
+注意,zhùyì,chú ý,chú ý,hsk3 tuan25
+结束,jiéshù,kết thúc,kết thúc,hsk3 tuan25
+护照,hùzhào,hộ chiếu,hộ chiếu,hsk3 tuan26
+行李,xíngli,hành lý,hành lý,hsk3 tuan26
+宾馆,bīnguǎn,tân quán,"khách sạn, nhà khách",hsk3 tuan26
+检票,jiǎnpiào,kiểm phiếu,soát vé,hsk3 tuan26
+起飞,qǐfēi,khởi phi,cất cánh,hsk3 tuan26 chuquen
+晚点,wǎndiǎn,vãn điểm,"trễ giờ (tàu, máy bay)",hsk3 tuan26 chuquen
+迟到,chídào,trì đáo,đến muộn,hsk3 tuan26
+出发,chūfā,xuất phát,xuất phát,hsk3 tuan26
+站 (động từ),zhàn,trạm,đứng,hsk3 tuan26 chuquen
+到处,dàochù,đáo xứ,khắp nơi,hsk3 tuan26
+相机,xiàngjī,tướng cơ,máy ảnh,hsk3 tuan26
+照,zhào,chiếu,"chụp; soi, chiếu",hsk3 tuan26
+照片,zhàopiàn,chiếu phiến,tấm ảnh,hsk3 tuan26
+照相,zhàoxiàng,chiếu tướng,chụp ảnh,hsk3 tuan26
+带,dài,đới,mang theo; dẫn theo,hsk3 tuan26
+国家,guójiā,quốc gia,"đất nước, quốc gia",hsk3 tuan26 chuquen
+世界,shìjiè,thế giới,thế giới,hsk3 tuan26
+外地,wàidì,ngoại địa,"nơi khác, tỉnh khác",hsk3 tuan26 chuquen
+北方,běifāng,bắc phương,miền Bắc,hsk3 tuan26
+南方,nánfāng,nam phương,miền Nam,hsk3 tuan26
+东方,dōngfāng,đông phương,"phía đông, phương Đông",hsk3 tuan26
+西方,xīfāng,tây phương,"phía tây, phương Tây",hsk3 tuan26
+文化,wénhuà,văn hóa,văn hóa,hsk3 tuan26
+语言,yǔyán,ngữ ngôn,ngôn ngữ,hsk3 tuan26
+外语,wàiyǔ,ngoại ngữ,ngoại ngữ,hsk3 tuan26 chuquen
+留学,liúxué,lưu học,du học,hsk3 tuan26
+学期,xuéqī,học kỳ,học kỳ,hsk3 tuan26 chuquen
+放学,fàngxué,phóng học,tan học,hsk3 tuan26
+方便,fāngbiàn,phương tiện,"tiện lợi, thuận tiện",hsk3 tuan26
+安全,ānquán,an toàn,an toàn,hsk3 tuan26
+礼物,lǐwù,lễ vật,quà,hsk3 tuan26
+欢迎,huānyíng,hoan nghênh,chào mừng,hsk3 tuan26
+来自,láizì,lai tự,đến từ,hsk3 tuan26 chuquen
+市,shì,thị,thành phố,hsk3 tuan26 chuquen
+层,céng,tầng,tầng (lượng từ),hsk3 tuan26
+室,shì,thất,phòng (302室),hsk3 tuan26 chuquen
+园,yuán,viên,"vườn, khu",hsk3 tuan26
+米,mǐ,mễ,mét,hsk3 tuan26 chuquen
+经过,jīngguò,kinh quá,đi qua; quá trình,hsk3 tuan26 chuquen
+过去 (danh từ),guòqù,quá khứ,"quá khứ, trước kia",hsk3 tuan26 chuquen
+面前,miànqián,diện tiền,trước mặt,hsk3 tuan26 chuquen
+身边,shēnbiān,thân biên,"bên mình, bên cạnh",hsk3 tuan26 chuquen
+习惯,xíguàn,tập quán,thói quen; quen với,hsk3 tuan26
+过节,guòjié,quá tiết,"ăn lễ, đón lễ",hsk3 tuan26
+做客,zuòkè,tố khách,"đến chơi nhà, làm khách",hsk3 tuan26 chuquen
+认为,rènwéi,nhận vi,cho rằng,hsk3 tuan27 chuquen
+以为,yǐwéi,dĩ vi,tưởng là (thường là nhầm),hsk3 tuan27 chuquen
+相信,xiāngxìn,tương tín,tin tưởng,hsk3 tuan27
+了解,liǎojiě,liễu giải,"hiểu rõ, tìm hiểu",hsk3 tuan27
+明白,míngbai,minh bạch,hiểu; rõ ràng,hsk3 tuan27 chuquen
+懂得,dǒngde,đổng đắc,"hiểu, biết",hsk3 tuan27 chuquen
+清楚,qīngchu,thanh sở,rõ ràng; hiểu rõ,hsk3 tuan27
+忘记,wàngjì,vong ký,quên,hsk3 tuan27 chuquen
+记,jì,ký,nhớ; ghi lại,hsk3 tuan27 chuquen
+发现,fāxiàn,phát hiện,"phát hiện, nhận ra",hsk3 tuan27
+发生,fāshēng,phát sinh,xảy ra,hsk3 tuan27
+感到,gǎndào,cảm đáo,cảm thấy,hsk3 tuan27
+关心,guānxīn,quan tâm,quan tâm,hsk3 tuan27
+关注,guānzhù,quan chú,"chú ý, theo dõi",hsk3 tuan27
+放心,fàngxīn,phóng tâm,yên tâm,hsk3 tuan27
+小心,xiǎoxīn,tiểu tâm,cẩn thận,hsk3 tuan27
+着急,zháojí,trước cấp,"sốt ruột, cuống",hsk3 tuan27
+急,jí,cấp,"gấp, vội",hsk3 tuan27
+满意,mǎnyì,mãn ý,hài lòng,hsk3 tuan27
+愿意,yuànyì,nguyện ý,"sẵn lòng, muốn",hsk3 tuan27
+同意,tóngyì,đồng ý,đồng ý,hsk3 tuan27 chuquen
+喜爱,xǐ'ài,hỷ ái,yêu thích,hsk3 tuan27 chuquen
+开心,kāixīn,khai tâm,vui vẻ,hsk3 tuan27
+安静,ānjìng,an tĩnh,yên tĩnh,hsk3 tuan27
+奇怪,qíguài,kỳ quái,kỳ lạ,hsk3 tuan27
+好像,hǎoxiàng,hảo tượng,"hình như, giống như",hsk3 tuan27
+看来,kànlái,khán lai,xem ra,hsk3 tuan27 chuquen
+听说,tīngshuō,thính thuyết,nghe nói,hsk3 tuan27 chuquen
+对话,duìhuà,đối thoại,"đối thoại, hội thoại",hsk3 tuan27 chuquen
+回答,huídá,hồi đáp,trả lời,hsk3 tuan27
+讲,jiǎng,giảng,"nói, kể, giảng",hsk3 tuan27
+声音,shēngyīn,thanh âm,"âm thanh, giọng nói",hsk3 tuan27
+声,shēng,thanh,tiếng; lần phát ra tiếng,hsk3 tuan27
+服务,fúwù,phục vụ,phục vụ,hsk3 tuan27
+照顾,zhàogù,chiếu cố,chăm sóc,hsk3 tuan27
+坚持,jiānchí,kiên trì,kiên trì,hsk3 tuan27
+生活,shēnghuó,sinh hoạt,cuộc sống; sinh sống,hsk3 tuan27
+出生,chūshēng,xuất sinh,sinh ra,hsk3 tuan27 chuquen
+长 (động từ),zhǎng,trưởng,"lớn lên, mọc; trông (có vẻ)",hsk3 tuan27 chuquen
+养,yǎng,dưỡng,nuôi,hsk3 tuan27
+心里,xīnlǐ,tâm lý,trong lòng,hsk3 tuan27
+借,jiè,tá,mượn; cho mượn,hsk3 tuan27
+还 (động từ),huán,hoàn,trả lại,hsk3 tuan27 chuquen
+得到,dédào,đắc đáo,"đạt được, nhận được",hsk3 tuan27 chuquen
+得 (得到),dé,đắc,"được, giành được; mắc (bệnh)",hsk3 tuan27 chuquen
+半天,bàntiān,bán thiên,nửa ngày; hồi lâu,hsk3 tuan28 chuquen
+遍,biàn,biến,"lần, lượt (từ đầu đến cuối)",hsk3 tuan28
+别的,biéde,biệt đích,cái khác,hsk3 tuan28 chuquen
+不见,bújiàn,bất kiến,không gặp; biến mất,hsk3 tuan28 chuquen
+不用,búyòng,bất dụng,không cần,hsk3 tuan28
+不同,bù tóng,bất đồng,khác nhau,hsk3 tuan28 chuquen
+不行,bùxíng,bất hành,không được,hsk3 tuan28
+差,chà,sai,kém; thiếu,hsk3 tuan28
+差不多,chàbuduō,sai bất đa,"gần như, xấp xỉ",hsk3 tuan28
+常见,cháng jiàn,thường kiến,"thường gặp, phổ biến",hsk3 tuan28 chuquen
+常用,cháng yòng,thường dụng,thường dùng,hsk3 tuan28
+打算,dǎsuàn,đả toán,dự định,hsk3 tuan28
+大概,dàgài,đại khái,"khoảng, có lẽ",hsk3 tuan28
+得分,défēn,đắc phân,ghi điểm; điểm số,hsk3 tuan28 chuquen
+地 (danh từ),dì,địa,"đất, mặt đất",hsk3 tuan28 chuquen
+方法,fāngfǎ,phương pháp,phương pháp,hsk3 tuan28
+分开,fēnkāi,phân khai,"tách ra, xa nhau",hsk3 tuan28 chuquen
+干,gàn,cán,làm,hsk3 tuan28
+好多,hǎoduō,hảo đa,rất nhiều,hsk3 tuan28 chuquen
+极,jí,cực,cực kỳ (…极了),hsk3 tuan28
+加,jiā,gia,"thêm, cộng",hsk3 tuan28
+刻,kè,khắc,khắc (15 phút),hsk3 tuan28
+难看,nánkàn,nan khán,"xấu, khó coi",hsk3 tuan28
+难听,nántīng,nan thính,khó nghe,hsk3 tuan28
+其他,qítā,kỳ tha,"khác, còn lại",hsk3 tuan28
+起,qǐ,khởi,"dậy, lên",hsk3 tuan28 chuquen
+挺,tǐng,đĩnh,"khá, rất (挺…的)",hsk3 tuan28
+一共,yígòng,nhất cộng,tổng cộng,hsk3 tuan28
+一块儿,yíkuàir,nhất khối nhi,cùng nhau,hsk3 tuan28 chuquen
+以上,yǐshàng,dĩ thượng,trở lên; phía trên,hsk3 tuan28 chuquen
+以下,yǐxià,dĩ hạ,trở xuống; phía dưới,hsk3 tuan28 chuquen
+一般,yìbān,nhất ban,bình thường; thông thường,hsk3 tuan28
+用,yòng,dụng,dùng,hsk3 tuan28
+有名,yǒumíng,hữu danh,nổi tiếng,hsk3 tuan28 chuquen
+有用,yǒuyòng,hữu dụng,có ích,hsk3 tuan28
+员,yuán,viên,hậu tố chỉ người (运动员),hsk3 tuan28
+怎么办,zěnme bàn,chẩm ma biện,làm sao bây giờ,hsk3 tuan28
+怎样,zěnyàng,chẩm dạng,như thế nào,hsk3 tuan28 chuquen
+直到,zhídào,trực đáo,cho đến khi,hsk3 tuan28
+中,zhōng,trung,"giữa, trong",hsk3 tuan28 chuquen
+种,zhǒng,chủng,loại,hsk3 tuan28
+子,zi,tử,hậu tố danh từ (桌子),hsk3 tuan28 chuquen
+最好,zuìhǎo,tối hảo,tốt nhất là,hsk3 tuan28 chuquen
+最近,zuìjìn,tối cận,"gần đây, dạo này",hsk3 tuan28 chuquen
+行,xíng,hành,"được, ổn",hsk3 tuan28
