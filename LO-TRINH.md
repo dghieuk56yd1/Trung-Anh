@@ -1,15 +1,17 @@
-# Lộ trình 24 tuần: TOEIC 750 + HSK 3 (28/12/2026 → 13/06/2027)
+# Lộ trình TOEIC 750 + HSK 3, học 2–3 giờ/ngày (28/12/2026 → 05/09/2027)
 
 ## 1. Mục tiêu và mức khả thi
 
-**Đầu vào:** TOEIC khoảng 400–500, tiếng Trung cuối HSK 1. Quỹ giờ đang giả định 4 giờ/ngày.
+**Đầu vào:** TOEIC khoảng 400–500, tiếng Trung cuối HSK 1, 2–3 giờ/ngày (tính trung bình 2,5 giờ).
 
-| | Sàn (gần như phải đạt) | Mục tiêu | Kéo dài |
-|---|---|---|---|
-| TOEIC L&R | 650 | **750** (L 400 + R 350), thi tuần 24 | – |
-| Tiếng Trung | HSK 2 bản 3.0 (500 từ) | **HSK 3 bản 3.0 (1.000 từ), thi 16/05** | HSK 4 (2.000 từ), khoảng tháng 10–12/2027 |
+| Mốc | TOEIC L&R | Tiếng Trung (HSK 3.0) |
+|---|---|---|
+| **6 tháng** (13/06/2027) | 650, tốt thì 700 | Khoảng 820 từ, vững HSK 2 |
+| **Gần 7 tháng** (18/07/2027) | giữ nhịp | **Thi HSK 3** (1.000 từ) |
+| **Hơn 8 tháng** (05/09/2027) | **Thi, đích 750** | giữ nhịp |
 
-Hai kỳ thi cách nhau khoảng 4 tuần: xong HSK 3 thì 4 tuần cuối dồn cho TOEIC.
+- 2,5 giờ/ngày trong 6 tháng là khoảng 420 giờ cho **cả hai** thứ tiếng, không đủ để vừa 750 vừa HSK 3. Cách chia dưới đây chạy song song 24 tuần, rồi **dồn lần lượt**: HSK 3 trước, TOEIC sau.
+- **Nếu bắt buộc phải có chứng chỉ trong 6 tháng:** thi TOEIC tuần 24 lấy 650–700, thi HSK 2 ngày 16/05 hoặc 26/06.
 
 **HSK đã đổi đề.** Theo các nguồn tra được, HSK 3.0 thay bản cũ từ 13/12/2026. Số từ tích lũy:
 
@@ -18,108 +20,122 @@ Hai kỳ thi cách nhau khoảng 4 tuần: xong HSK 3 thì 4 tuần cuối dồn
 | Bản cũ (2.0) | 150 | 300 | 600 | 1.200 |
 | Bản mới (3.0) | 300 | 500 | 1.000 | 2.000 |
 
-- HSK 3 mới (1.000 từ) đã gần bằng HSK 4 cũ (1.200 từ) về lượng từ. Học HSK 4 mới trong 6 tháng song song TOEIC là quá tải.
+- HSK 3 mới (1.000 từ) đã gần bằng HSK 4 cũ (1.200 từ) về lượng từ.
 - **"Cuối HSK 1" theo bản cũ là khoảng 150 từ, bản mới cần 300.** Bảng dưới tính từ 150 từ; tuần 1 rà lại, thuộc nhiều hơn thì nhảy tới tuần có tổng từ tương ứng.
 - Chỉ dùng danh sách từ và đề mẫu ghi rõ **HSK 3.0**. Sách và đề "HSK 3/4" cũ chỉ để luyện thêm.
 
-**Quỹ giờ: 4 giờ/ngày × 6 ngày + Chủ nhật 3,5 giờ** (tổng khoảng 420 giờ Anh, 240 giờ Trung).
+**Quỹ giờ**
 
-- Bảng ước tính cũ của Saegusa: đi từ TOEIC 350 lên 750 cần khoảng 950 giờ. Một nghiên cứu mới hơn ở Nhật: khoảng 300 giờ trở lên để tới tầm 600.
-- Từ khoảng 450 lên 750 trong 420 giờ là làm được nhưng không dư. Đầu vào sát 400 thì khả năng phải dời thi thêm 4–6 tuần.
+| Giai đoạn | Anh | Trung | Tổng Anh | Tổng Trung |
+|---|---|---|---|---|
+| Tuần 1–24, song song | 11,5 giờ/tuần | 6 giờ/tuần | 276 giờ | 144 giờ |
+| Tuần 25–29, dồn HSK 3 | 30'/ngày | 2 giờ/ngày | 17 giờ | 70 giờ |
+| Tuần 30–36, dồn TOEIC | 2 giờ/ngày | 20'/ngày | 98 giờ | 16 giờ |
+| **Cộng** | | | **khoảng 390 giờ** | **khoảng 230 giờ** |
 
-**Chọn tốc độ** (ước lượng):
-
-| Giờ/ngày | Cách chạy | Kết quả nên kỳ vọng |
-|---|---|---|
-| 7–8 giờ | 3 tháng: gộp 2 tuần trong bảng thành 1 | TOEIC 650–700, HSK 3 sát nút |
-| **4 giờ** | **6 tháng: theo đúng bảng dưới** | **TOEIC 700–750, HSK 3** |
-| 2–2,5 giờ | 6 tháng: ưu tiên TOEIC, Trung chỉ 40 phút/ngày | TOEIC 600–650, HSK 2 + một phần HSK 3 |
+- Để so sánh: bảng ước tính cũ của Saegusa ghi khoảng 950 giờ cho TOEIC 350 → 750; một nghiên cứu mới hơn ở Nhật ghi khoảng 300 giờ trở lên để tới tầm 600. Nên 750 vào tháng 9 là làm được nhưng không dư.
 
 ## 2. Dùng tài liệu nào, lúc nào
 
 | Tài liệu | Dùng từ | Vai trò |
 |---|---|---|
 | Sách TOEIC + ngữ pháp | Tuần 1 | Nguồn học chính |
-| App luyện đề | Tuần 1 (test đầu vào), tuần 2 trở đi | Luyện theo part, thi thử, lấy câu sai |
-| Hack Não IELTS quyển 1 | Tuần 4–11 | Từ vựng bổ trợ |
-| Hack Não IELTS quyển 2 | Tuần 12–18 | Từ vựng bổ trợ |
-| SuperChinese Plus | Tuần 1 | Nguồn học chính, khoảng 5 unit/tuần |
+| App luyện đề | Tuần 1 | Test đầu vào, luyện theo part, lấy câu sai |
+| Hack Não IELTS quyển 1 | Tuần 9–24 | Từ vựng bổ trợ, 4 từ/ngày |
+| Hack Não IELTS quyển 2 | Sau khi đạt 750 | Để dành, không chèn vào lộ trình này |
+| SuperChinese Plus | Tuần 1 | Nguồn học chính, khoảng 3 unit/tuần |
 | Danh sách từ HSK 3.0 + Anki | Tuần 1 | Thước đo tiến độ thật |
 
-- **Ba tuần đầu chưa mở Hack Não IELTS,** dành chỗ cho từ vựng TOEIC và vá ngữ pháp. Bộ này thiên học thuật, còn TOEIC toàn ngữ cảnh văn phòng: hợp đồng, giao hàng, tuyển dụng, lịch họp. Chia đều số unit mỗi quyển cho số tuần ở trên; chủ đề quá học thuật thì đọc lướt.
+- **Vì sao gác quyển 2:** Hack Não IELTS thiên học thuật, còn TOEIC toàn ngữ cảnh văn phòng (hợp đồng, giao hàng, tuyển dụng, lịch họp). Ít giờ thì ưu tiên từ sai trong đề TOEIC.
 - Nếu kệ sách chưa có, mua thêm đúng 2 thứ: một cuốn **từ vựng TOEIC theo chủ đề** (kiểu *600 Essential Words for the TOEIC*) và một bộ **đề ETS** bản mới.
 - SuperChinese có 8 level (24 unit/level), phủ HSK 1–5, nhưng không nói rõ theo bản 2.0 hay 3.0. Vì vậy đo tiến độ bằng **số từ trong danh sách HSK 3.0**, không đo bằng số level.
 
-## 3. Lịch một ngày (4 giờ)
+## 3. Lịch một ngày (2,5 giờ, tuần 1–24)
 
 | Khung | Việc | Ngôn ngữ |
 |---|---|---|
-| Sáng, 45' | 1 unit SuperChinese + đọc to, shadowing | Trung |
-| Trưa, 10' + 10' | Anki từ cũ, hai bộ thẻ riêng | Trung + Anh |
-| Đi lại/rửa bát, 20' | Nghe lại audio **đã học hôm qua** | Anh |
-| Tối 1, 60' | Ngữ pháp hoặc kỹ năng của tuần + 15 từ mới | Anh |
-| Tối 2, 60' | 35' làm bài theo part, 25' chữa lỗi | Anh |
-| Trước ngủ, 35' | 8–10 từ mới, gõ/viết 5 câu, nghe hội thoại | Trung |
+| Sáng, 25' | Nửa unit SuperChinese + đọc to, shadowing | Trung |
+| Trưa, 5' + 5' | Anki từ cũ, hai bộ thẻ riêng | Trung + Anh |
+| Đi lại/rửa bát, 15' | Nghe lại audio **đã học hôm qua** | Anh |
+| Tối, 75' | 10' học 10 từ mới, 35' làm bài, 30' chữa lỗi hoặc ngữ pháp | Anh |
+| Trước ngủ, 25' | 5 từ mới, gõ 3 câu, nghe hội thoại | Trung |
 
-**Chủ đề theo thứ**
+| Hôm đó có | Cách điều chỉnh |
+|---|---|
+| 3 giờ | Thêm 30' tiếng Anh vào part yếu nhất |
+| 2 giờ | Bỏ 15' nghe, buổi tối còn 60' |
+| Dưới 1 giờ | 30' tối thiểu: Anki cả hai (10') + 10 câu Part 5 (5') + ôn lại unit (15') |
 
-| Thứ | Tối 1 | Tối 2 |
-|---|---|---|
-| 2, 4, 6 | Ngữ pháp, từ loại | Reading (Part 5–6–7) |
-| 3, 5, 7 | Từ vựng theo chủ đề, phát âm | Listening (Part 1–4) + chép chính tả |
-| Chủ nhật | Sáng: test 2 giờ (mini hoặc full). Chiều: chữa đề 30' + 60' ôn Trung | Lập kế hoạch tuần tới |
-
-**Ngày bận, làm bản tối thiểu 45':** Anki cả hai (20') + 15 câu Part 5 (10') + nửa unit SuperChinese (15'). Không bỏ trắng quá 1 ngày.
+- **Thứ 2, 4, 6:** ngữ pháp + Reading (Part 5–6–7).
+- **Thứ 3, 5, 7:** từ vựng + Listening (Part 1–4), có chép chính tả.
+- **Chủ nhật:** 2 giờ làm test ngắn và chữa, 30' ôn Trung. Tuần có full test thì làm full 2 giờ, chữa vào thứ 2 và thứ 3.
 
 ## 4. Chi tiết từng tuần
 
-### Giai đoạn 1: Vá nền, vào part luôn (tuần 1–7)
+### Giai đoạn 1: Vá nền, Part 1–2–5 (tuần 1–8)
 
 | Tuần | Tiếng Anh | Tiếng Trung | Tổng từ Trung |
 |---|---|---|---|
-| 1 (28/12–03/01) | **Full test đầu vào.** Vị trí danh/động/tính/trạng từ, thì cơ bản. Part 1 | Rà danh sách HSK 1 (3.0), vá thanh điệu. 了 | 190 |
-| 2 (04–10/01) | Thì hoàn thành, hòa hợp S–V, bị động. Part 2: Wh- | 想/要/会/能, lượng từ, thời gian | 240 |
-| 3 (11–17/01) | to V/V-ing, modal, giới từ/liên từ. Part 2: trả lời gián tiếp | 过, 正在. **Đề mẫu HSK 1** | 300 |
-| 4 (18–24/01) | Mệnh đề quan hệ, so sánh, đại từ. Part 6. Bắt đầu Part 3 | 着, 比 | 350 |
-| 5 (25–31/01) | Part 5–6 bấm giờ. Part 3 | 得, 一点儿/有点儿 | 400 |
-| 6 (01–07/02, **Tết 06/02**) | Part 4, Part 7: email, thông báo. Từ thứ 5: chỉ Anki + nghe | 从/离/往/给/对. Từ thứ 5: chỉ Anki | 430 |
-| 7 (08–14/02) | Ôn sổ lỗi. **CN 14/02: Checkpoint 1** | Ôn nhẹ | 450 |
+| 1 (28/12–03/01) | **Full test đầu vào.** Vị trí danh/động/tính/trạng từ | Rà danh sách HSK 1 (3.0), vá thanh điệu | 175 |
+| 2 (04–10/01) | Thì cơ bản. Part 1, Part 5 | 了, lượng từ | 205 |
+| 3 (11–17/01) | Thì hoàn thành, hòa hợp S–V, bị động. Part 2: Wh- | 想/要/会/能, thời gian | 235 |
+| 4 (18–24/01) | to V/V-ing, modal. Part 2: Yes/No, trả lời gián tiếp | 过, 正在 | 265 |
+| 5 (25–31/01) | Giới từ, liên từ. Part 2 + Part 5 | 着. **Đề mẫu HSK 1** | 300 |
+| 6 (01–07/02, **Tết 06/02**) | Ôn. Từ thứ 5: chỉ Anki + nghe | 比. Từ thứ 5: chỉ Anki | 315 |
+| 7 (08–14/02) | Mệnh đề quan hệ, so sánh, đại từ | Ôn nhẹ | 325 |
+| 8 (15–21/02) | Part 6, ôn sổ lỗi. **CN 21/02: Checkpoint 1** | 得, 一点儿/有点儿 | 355 |
 
-Từ vựng Anh: 15 từ/ngày. Tuần 1–3 lấy theo chủ đề TOEIC (văn phòng, tuyển dụng, mua sắm, du lịch, tài chính); từ tuần 4: 8 từ TOEIC (ưu tiên từ sai trong đề) + 7 từ Hack Não.
-
-### Giai đoạn 2: Listening dài và Part 7 (tuần 8–12)
-
-| Tuần | Tiếng Anh | Tiếng Trung | Tổng từ Trung |
-|---|---|---|---|
-| 8 (15–21/02) | Part 3: 3 người nói, biểu đồ. Part 7: quảng cáo, bài báo | 因为…所以, 虽然…但是, 就/才. **Đề mẫu HSK 2** | 500 |
-| 9 (22–28/02) | Part 4: talk, announcement. Part 7: chuỗi tin nhắn | Bổ ngữ kết quả 完/到/见/好 | 550 |
-| 10 (01–07/03) | Part 3–4: câu suy luận (*imply*). Part 7 đoạn đôi | 把 | 600 |
-| 11 (08–14/03) | Part 3–4: paraphrase. Part 7 đoạn ba | 被, 越来越, 越…越 | 650 |
-| 12 (15–21/03) | Vá 3 loại lỗi nhiều nhất. **CN 21/03: Checkpoint 2** | Bổ ngữ xu hướng 上来/下去/起来 | 700 |
-
-### Giai đoạn 3: Tốc độ và sức bền (tuần 13–18)
+### Giai đoạn 2: Part 3–4–7 (tuần 9–16)
 
 | Tuần | Tiếng Anh | Tiếng Trung | Tổng từ Trung |
 |---|---|---|---|
-| 13 (22–28/03) | Part 5–6 khó: collocation, từ dễ nhầm. Giọng Anh, Úc | Bổ ngữ khả năng 看得懂/看不懂 | 750 |
-| 14 (29/03–04/04) | Reading 100 câu/75 phút × 1. **CN: full test** | 除了…以外, 一边…一边 | 800 |
-| 15 (05–11/04) | Listening 100 câu × 2, chép chính tả đoạn sai | 如果…就, 只要…就 | 850 |
-| 16 (12–18/04) | Reading 100 câu × 2. **CN: full test** | 先…再…然后, 又…又. Đề HSK 3 theo từng phần | 900 |
-| 17 (19–25/04) | Vá part yếu nhất | Đọc đoạn ngắn, nghe tốc độ thật. Hạn thi giấy: 19/04 | 950 |
-| 18 (26/04–02/05) | Ôn lỗi. **CN 02/05: Checkpoint 3** | **1 đề HSK 3 bấm giờ: chốt có thi 16/05 không** | 1.000 |
+| 9 (22–28/02) | Part 3: đọc trước câu hỏi. Part 7: email, thông báo | 从/离/往/给/对 | 385 |
+| 10 (01–07/03) | Part 3: 3 người nói, biểu đồ. Part 7: quảng cáo, bài báo | 因为…所以, 虽然…但是 | 415 |
+| 11 (08–14/03) | Part 4: announcement, talk. Part 5–6 bấm giờ | 就/才 | 445 |
+| 12 (15–21/03) | Part 4. Part 7: chuỗi tin nhắn. **CN: nửa đề** | Bổ ngữ kết quả 完/到/见/好 | 475 |
+| 13 (22–28/03) | Part 3–4: câu suy luận (*imply*). Part 7 đoạn đôi | Ôn. **Đề mẫu HSK 2** | 500 |
+| 14 (29/03–04/04) | Part 3–4: paraphrase. Part 7 đoạn đôi | 把 | 530 |
+| 15 (05–11/04) | Part 7 đoạn ba. Part 5 | 被 | 560 |
+| 16 (12–18/04) | Vá 3 loại lỗi nhiều nhất. **CN 18/04: Checkpoint 2** | 越来越, 越…越 | 590 |
 
-### Giai đoạn 4: Thi (tuần 19–24)
+### Giai đoạn 3: Tốc độ (tuần 17–24)
 
 | Tuần | Tiếng Anh | Tiếng Trung | Tổng từ Trung |
 |---|---|---|---|
-| 19 (03–09/05) | 1 full test, chữa 2 buổi | 2 đề HSK 3, nói 15'/ngày. Hạn thi máy: 06/05 | ôn |
-| 20 (10–16/05) | Chỉ 1 giờ/ngày: Anki + 1 part | 2 đề, ôn từ sai. **CN 16/05: thi HSK 3** | ôn |
-| 21 (17–23/05) | 3 giờ/ngày: 2 full test | 1 giờ/ngày: bắt đầu từ HSK 4 | 1.040 |
-| 22 (24–30/05) | 2 full test. **Checkpoint 4: chốt lịch thi TOEIC** | 1 giờ/ngày | 1.080 |
-| 23 (31/05–06/06) | 2 full test, đúng giờ thi thật | 1 giờ/ngày | 1.120 |
-| 24 (07–13/06) | Giảm tải, ôn sổ lỗi. **Thi TOEIC** | Anki | 1.160 |
+| 17 (19–25/04) | Part 5–6 khó: collocation. Part 2 giọng Anh, Úc | Bổ ngữ xu hướng 上来/下去/起来 | 620 |
+| 18 (26/04–02/05) | Reading 100 câu/75 phút. Part 4 | Bổ ngữ khả năng 看得懂/看不懂 | 650 |
+| 19 (03–09/05) | Listening 100 câu, chép chính tả đoạn sai | 除了…以外 | 680 |
+| 20 (10–16/05) | Vá part yếu nhất. **CN: full test** | 一边…一边 | 710 |
+| 21 (17–23/05) | Vá part yếu thứ hai. Reading bấm giờ | 如果…就, 只要…就 | 740 |
+| 22 (24–30/05) | Part 7 đoạn đôi, ba. **CN: full test** | 先…再…然后, 又…又 | 770 |
+| 23 (31/05–06/06) | Vá 3 loại lỗi nhiều nhất | Đọc đoạn ngắn | 800 |
+| 24 (07–13/06) | Ôn lỗi. **CN 13/06: Checkpoint 3** | Ôn | 820 |
 
-**Lịch HSK 2027 tra được:** 16/05 (đăng ký thi giấy tới 19/04, thi máy tới 06/05); dự phòng 26/06 (thi giấy tới 30/05, thi máy tới 16/06). Xác nhận lại với điểm thi ở Việt Nam. Nên chọn thi máy vì được chốt sau khi có kết quả đề tuần 18.
+Checkpoint 3 là đề thi thử ở nhà. Chỉ đăng ký thi TOEIC thật lúc này nếu cần chứng chỉ sớm.
+
+### Giai đoạn 4: Dồn HSK 3 (tuần 25–29), Trung 2 giờ + Anh 30'
+
+| Tuần | Tiếng Trung | Tiếng Anh, 30'/ngày | Tổng từ Trung |
+|---|---|---|---|
+| 25 (14–20/06) | 7–8 từ/ngày, đề HSK 3: phần Nghe | Anki + 15 câu Part 5 | 865 |
+| 26 (21–27/06) | Đề HSK 3: phần Đọc. Hạn thi giấy: 21/06 | Anki + 1 đoạn Part 3 | 910 |
+| 27 (28/06–04/07) | Phần Viết, nói 15'/ngày. 1 đề đủ | Anki + 1 bài Part 7 | 955 |
+| 28 (05–11/07) | **1 đề bấm giờ trước 08/07: chốt đăng ký thi máy** | Anki + 15 câu Part 5 | 1.000 |
+| 29 (12–18/07) | 2 đề, ôn từ sai. **CN 18/07: thi HSK 3** | Chỉ Anki | ôn |
+
+### Giai đoạn 5: Dồn TOEIC (tuần 30–36), Anh 2 giờ + Trung 20' Anki
+
+| Tuần | Tiếng Anh |
+|---|---|
+| 30 (19–25/07) | 1 full test, thống kê lại lỗi theo part |
+| 31 (26/07–01/08) | Vá part yếu nhất. 1 full test |
+| 32 (02–08/08) | Vá part yếu thứ hai. 1 full test + Reading 100 câu |
+| 33 (09–15/08) | 2 full test, chữa mỗi đề 2 buổi |
+| 34 (16–22/08) | 2 full test. **Checkpoint 4: chốt lịch thi** |
+| 35 (23–29/08) | 2 full test, đúng giờ thi thật |
+| 36 (30/08–05/09) | Giảm tải, ôn sổ lỗi. **Thi TOEIC** |
+
+**Lịch HSK 2027 tra được:** 16/05, 26/06, 18/07 (18/07: đăng ký thi giấy tới 21/06, thi máy tới 08/07). Xác nhận lại với điểm thi ở Việt Nam.
 
 ## 5. Checkpoint: đạt thì đi tiếp, trượt thì sửa
 
@@ -127,13 +143,14 @@ Các mốc TOEIC dưới đây là mốc kế hoạch tự đặt, không phải
 
 | Mốc | TOEIC | Tiếng Trung | Nếu trượt |
 |---|---|---|---|
-| Tuần 7 (14/02) | ≥ 530 | 400/450 từ | Thêm 1 tuần ngữ pháp + Part 2, 5; tạm dừng Hack Não |
-| Tuần 12 (21/03) | ≥ 600 | 630/700 từ | Trung giảm còn 5 từ mới/ngày, dời HSK sang 26/06 |
-| Tuần 18 (02/05) | ≥ 680 | ≥ 70% đề HSK 3 | TOEIC: dồn vào part yếu nhất. HSK: dời sang 26/06 |
-| Tuần 22 (30/05) | 2 đề liền ≥ 750 | – | Dời TOEIC 4–6 tuần, hoặc thi lấy 650–700 trước |
+| Tuần 8 (21/02) | ≥ 500 | 320/355 từ | Thêm 1–2 tuần ngữ pháp + Part 2, 5; hoãn Hack Não |
+| Tuần 16 (18/04) | ≥ 580 | 530/590 từ | Bỏ hẳn Hack Não, dồn vào part yếu nhất |
+| Tuần 24 (13/06) | ≥ 650 | 740/820 từ | TOEIC: thêm 3–4 tuần ở giai đoạn 5. Trung: dời HSK 3 sang đợt sau |
+| Tuần 28 (trước 08/07) | – | ≥ 70% đề HSK 3 | Dời sang đợt sau 18/07 |
+| Tuần 34 (22/08) | 2 đề liền ≥ 750 | – | Dời TOEIC 4–6 tuần |
 
-- **Test tuần 1 dưới 400:** kéo dài phần ngữ pháp tuần 1–4 thành 6 tuần. **Từ 500 trở lên:** gộp tuần 1–2, vào Part 3 sớm.
-- **Khi hụt giờ, cắt theo thứ tự:** Hack Não → viết tay chữ Hán → full test thứ hai trong tuần. Không cắt Anki và chữa lỗi.
+- **Test tuần 1 dưới 400:** kéo dài giai đoạn 1 thành 10 tuần. **Từ 500 trở lên:** bỏ tuần 2, vào Part 3 từ tuần 6.
+- **Khi hụt giờ, cắt theo thứ tự:** Hack Não → nghe lúc đi lại → full test thứ hai trong tuần. Không cắt Anki và chữa lỗi.
 
 ## 6. Cần đúng bao nhiêu câu để 750
 
@@ -157,22 +174,22 @@ Các mốc TOEIC dưới đây là mốc kế hoạch tự đặt, không phải
 - **Listening:** nghe 2 lần không script → chép chính tả 5–8 câu khó → so script → shadowing 3 lần → hôm sau nghe lại.
 - **Từ vựng Anh:** học cả cụm (*submit a report*, *in advance*), kèm từ loại (*apply – applicant – application*).
 - **Từ vựng Trung:** mỗi thẻ có chữ Hán + pinyin + audio + 1 câu. Nhìn chữ đọc được âm và nghĩa mới tính là thuộc. Tận dụng âm Hán Việt (注意 chú ý, 准备 chuẩn bị) nhưng vẫn học thanh điệu riêng.
-- **Viết chữ Hán:** viết tay khoảng 100 chữ cơ bản đầu để quen bộ thủ và nét. Sau đó gõ pinyin nếu định thi máy; định thi giấy thì giữ 10' viết tay/ngày.
+- **Viết chữ Hán:** chỉ học nét và bộ thủ cơ bản, còn lại gõ pinyin và chọn thi máy. Bắt buộc thi giấy thì mới thêm 10' viết tay/ngày.
 - **Nói tiếng Trung từ tuần 1.** Đề HSK 3 mới có phần nói đi kèm theo một số nguồn; các nguồn chưa thống nhất có bắt buộc hay không, nên hỏi điểm thi trước khi đăng ký.
 - **Tránh lẫn hai thứ tiếng:** không học từ mới Anh và Trung trong cùng một buổi.
-- **Giới hạn Anki:** 15 thẻ mới Anh + 8–10 thẻ mới Trung/ngày. Ôn dồn quá 150 thẻ thì ngừng thêm thẻ mới tới khi sạch.
+- **Giới hạn Anki:** 10 thẻ mới Anh + 5 thẻ mới Trung/ngày. Ôn dồn quá 100 thẻ thì ngừng thêm thẻ mới tới khi sạch.
 
 ## 8. Tuần đầu tiên, làm đúng thế này
 
-| Ngày | Tiếng Anh (2,5 giờ) | Tiếng Trung (1,5 giờ) |
+| Ngày | Tiếng Anh (95') | Tiếng Trung (55') |
 |---|---|---|
-| T2 28/12 | Full test đầu vào, ghi điểm từng part | Rà 300 từ HSK 1 (3.0), đánh dấu từ chưa thuộc |
-| T3 29/12 | Chữa Listening, 15 từ | Thu âm bảng pinyin, sửa thanh sai + 8 từ |
-| T4 30/12 | Chữa Reading, lập sổ lỗi | 1 unit + 8 từ, biến điệu 不, 一, thanh 3 |
-| T5 31/12 | Vị trí từ loại, 30 câu Part 5, 15 từ | 1 unit + 8 từ, ôn 是/有/在 |
-| T6 01/01 | Hiện tại, quá khứ, tương lai, 30 câu Part 5 | 1 unit + 8 từ, 了 |
-| T7 02/01 | Part 1: 12 câu + Part 2: 25 câu, 15 từ | 1 unit + 8 từ, nói 5 câu về bản thân |
-| CN 03/01 | Ôn 45 từ, làm lại câu sai | Kiểm tra lại 190 từ |
+| T2 28/12 | Full test: Listening 45', ghi điểm từng part | Rà 300 từ HSK 1 (3.0), đánh dấu từ chưa thuộc |
+| T3 29/12 | Full test: Reading 75', ghi điểm từng part | Thu âm bảng pinyin, sửa thanh sai |
+| T4 30/12 | Chữa Reading, lập sổ lỗi, 10 từ | Nửa unit + 5 từ, biến điệu 不, 一, thanh 3 |
+| T5 31/12 | Chữa Listening, 10 từ | Nửa unit + 5 từ, ôn 是/有/在 |
+| T6 01/01 | Vị trí danh từ, tính từ + 20 câu Part 5, 10 từ | Nửa unit + 5 từ |
+| T7 02/01 | Vị trí động từ, trạng từ + 20 câu Part 5, 10 từ | Nửa unit + 5 từ, nói 5 câu về bản thân |
+| CN 03/01 (120' + 30') | Ôn 40 từ, làm lại toàn bộ câu sai | 5 từ + kiểm tra lại 175 từ |
 
 ## 9. Bảng theo dõi
 
@@ -182,9 +199,9 @@ Các mốc TOEIC dưới đây là mốc kế hoạch tự đặt, không phải
 | 2 | | | | | |
 | 3 | | | | | |
 
-## 10. Sau tuần 24: lên HSK 4
+## 10. Sau tuần 36: lên HSK 4
 
-Còn khoảng 840 từ. Với 1,5–2 giờ/ngày và 50–60 từ/tuần là khoảng 14–17 tuần, cộng 2–3 tuần luyện đề: thi được từ khoảng tháng 10/2027, muộn nhất đợt 11/12/2027.
+Cần thêm 1.000 từ. Với 2 giờ/ngày và 50–60 từ/tuần là khoảng 17–20 tuần, cộng 2–3 tuần luyện đề: thi vào khoảng đầu năm 2028.
 
 ## Nguồn
 
