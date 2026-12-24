@@ -5,6 +5,12 @@
 <title>Lộ trình 36 tuần</title>
 <meta name="claude:search" content="Ứng dụng quản lý lộ trình học song song TOEIC 750 và HSK 3 trong 36 tuần, từ 28/12/2026 đến 05/09/2027. Có nhiệm vụ chi tiết cho từng ngày, lịch, 1.000 từ HSK 1–3, sổ lỗi, bảng điểm TOEIC và HSK. Study planner with daily tasks, vocabulary, error log and test scores.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta name="apple-mobile-web-app-title" content="Lộ trình">
+<meta name="theme-color" content="#edf1ed" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#101613" media="(prefers-color-scheme: dark)">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500&display=swap">
@@ -256,15 +262,19 @@ const timers={};
 const patch=(id,p,wait=0)=>{docs[id]=deep(docs[id]||{},p);pending[id]=pending[id]?deep(pending[id],p):p;mirror();queue(id,wait);update()};
 const remove=id=>{delete docs[id];pending[id]=null;mirror();queue(id,0);update()};
 const queue=(id,wait)=>{clearTimeout(timers[id]);if(dead){say(localMsg());return}if(ready)say('Đang lưu…');timers[id]=setTimeout(()=>flush(id),wait)};
+let running=0;const line=[]; // tối đa 4 lượt ghi cùng lúc, vì khôi phục có thể tạo vài trăm lượt
 async function flush(id,again=0){
   if(!ready||dead||flying[id]!==undefined||pending[id]===undefined)return;
+  if(running>=4){if(!line.includes(id))line.push(id);return}
+  running++;try{await send(id,again)}finally{running--;const n=line.shift();if(n)flush(n)}}
+async function send(id,again){
   const p=pending[id], ref=col.doc(id);delete pending[id];flying[id]=p;let bad=null;
   try{if(p===null){await ref.delete();onServer.delete(id)}else if(onServer.has(id))await ref.update(p);else{await ref.set(docs[id]);onServer.add(id)}}
   catch(e){bad=e?.code||'unavailable'}
   delete flying[id];
-  if(!bad){mirror();if(pending[id]!==undefined)return flush(id);if(!Object.keys(pending).length&&!Object.keys(flying).length)say('Đã lưu');return}
+  if(!bad){mirror();if(pending[id]!==undefined)queue(id,0);else if(!Object.keys(pending).length&&!Object.keys(flying).length)say('Đã lưu');return}
   pending[id]=pending[id]===undefined?p:(p===null||pending[id]===null)?pending[id]:deep(p,pending[id]);mirror();
-  if(bad==='invalid_argument'&&onServer.has(id)&&!again){onServer.delete(id);return flush(id,1)}
+  if(bad==='invalid_argument'&&onServer.has(id)&&!again){onServer.delete(id);return send(id,1)}
   if(['revoked','not_granted','capability_disabled','capability_removed','invalid_argument'].includes(bad)){dead=true;say(localMsg());return}
   if(bad==='quota_exceeded'){say('Bộ nhớ đầy, xóa bớt Sổ lỗi');return}
   if(again<3){timers[id]=setTimeout(()=>flush(id,again+1),1500*(again+1)+Math.random()*800);say('Đang thử lưu lại…')}else say('Chưa đồng bộ được, đã giữ trên máy');
@@ -285,6 +295,39 @@ async function connect(){
     update();
   },()=>{clearTimeout(slow);dead=true;say(localMsg())});
 }
+
+/* ---------- sao lưu ---------- */
+const solo=!window.claude?.use; // bản chạy riêng, ngoài Claude
+const b64={to:u=>{let o='';for(let i=0;i<u.length;i+=8192)o+=String.fromCharCode(...u.subarray(i,i+8192));return btoa(o)},from:t=>Uint8Array.from(atob(t),c=>c.charCodeAt(0))};
+const pipe=async(u,S)=>new Uint8Array(await new Response(new Blob([u]).stream().pipeThrough(S)).arrayBuffer());
+async function pack(){const u=new TextEncoder().encode(JSON.stringify({app:'lo-trinh-36',v:1,at:today(),docs}));
+  if(window.CompressionStream)try{return'LT36z:'+b64.to(await pipe(u,new CompressionStream('deflate-raw')))}catch{}return'LT36:'+b64.to(u)}
+async function unpack(text){const m=String(text).replace(/\s+/g,'').match(/LT36(z?):([A-Za-z0-9+/=]+)/);if(!m)throw 0;let u=b64.from(m[2]);if(m[1])u=await pipe(u,new DecompressionStream('deflate-raw'));
+  const o=JSON.parse(new TextDecoder().decode(u));if(o.app!=='lo-trinh-36'||!plain(o.docs))throw 0;return{at:/^\d{4}-\d\d-\d\d$/.test(o.at)?o.at:'',docs:clean(o.docs)}}
+// Chỉ nhận đúng các trường app dùng, đúng kiểu dữ liệu.
+function clean(src){const o={},bit=m=>Object.fromEntries(Object.entries(plain(m)?m:{}).filter(([k])=>/^[a-z0-9]{1,4}$/.test(k)).map(([k,v])=>[k,v?1:0])),str=(v,n=2000)=>typeof v==='string'?v.slice(0,n):'',day=v=>/^\d{4}-\d\d-\d\d$/.test(v),n=(v,a,b)=>typeof v==='number'&&v>=a&&v<=b;
+  for(const id in src){const v=src[id];if(!plain(v))continue;
+    if(id==='words')o[id]={k:bit(v.k)};
+    else if(/^d-/.test(id)&&idx[id.slice(2)]!==undefined){const d={};if(plain(v.t))d.t=bit(v.t);if(['25','3','2','0'].includes(v.m))d.m=v.m;if(str(v.note))d.note=str(v.note,8000);if(Object.keys(d).length)o[id]=d}
+    else if(/^e-[a-z0-9]+$/.test(id)&&day(v.at)&&str(v.q))o[id]={at:v.at,part:str(v.part,40),kind:str(v.kind,40),q:str(v.q),fix:str(v.fix),ok:v.ok?1:0};
+    else if(/^s-[a-z0-9]+$/.test(id)&&day(v.date)){if(v.type==='toeic'&&n(v.l,5,495)&&n(v.r,5,495))o[id]={type:'toeic',date:v.date,l:v.l,r:v.r};else if(v.type==='hsk'&&n(v.p,0,100))o[id]={type:'hsk',date:v.date,lv:str(v.lv,10),p:v.p}}}
+  return o}
+const tallyOf=d=>{const k=Object.keys(d),c=p=>k.filter(x=>x.startsWith(p)).length;return`${c('d-')} ngày, ${Object.values(d.words?.k||{}).filter(Boolean).length} từ đã thuộc, ${c('e-')} lỗi, ${c('s-')} điểm`};
+function backupBox(){
+  const msg=h('p',{role:'status',hidden:true,style:'margin-top:10px'}), tell=(t,bad)=>{msg.className=bad?'err':'muted';msg.textContent=t;msg.hidden=false};
+  const out=h('textarea.in.small',{readonly:true,rows:3,'aria-label':'Mã sao lưu',hidden:true,style:'margin-top:10px;overflow-wrap:anywhere'});
+  const inp=h('textarea.in.small',{rows:3,placeholder:'LT36…',oninput:()=>{ask.hidden=true;msg.hidden=true}}), ask=h('div',{hidden:true,style:'margin-top:10px'});
+  const read=async t=>{let b;try{b=await unpack(t)}catch{ask.hidden=true;return tell('Mã bị thiếu hoặc không đúng. Chép lại toàn bộ mã, bắt đầu bằng LT36.',1)}
+    const ids=Object.keys(b.docs);if(!ids.length){ask.hidden=true;return tell('Bản sao lưu này chưa có dữ liệu nào.',1)}
+    msg.hidden=true;ask.hidden=false;ask.replaceChildren(h('p',{},`Bản sao lưu${b.at?' ngày '+dmy(b.at):''}: ${tallyOf(b.docs)}. Gộp vào máy này? Chỗ nào trùng sẽ lấy theo bản sao lưu.`),
+      h('div',{style:'display:flex;gap:8px;margin-top:10px'},h('button.btn.pri',{type:'button',onclick:()=>{ids.forEach(id=>{docs[id]=deep(docs[id]||{},b.docs[id]);pending[id]=pending[id]?deep(pending[id],b.docs[id]):b.docs[id]});mirror();ids.forEach(id=>queue(id,0));update();inp.value='';ask.hidden=true;tell('Đã khôi phục: '+tallyOf(b.docs)+'.')}},'Gộp vào'),h('button.btn',{type:'button',onclick:()=>{ask.hidden=true}},'Thôi')))};
+  return h('section.card',{id:'sao-luu'},h('h3',{},'Sao lưu và chuyển máy'),h('p.small.muted',{style:'margin:4px 0 12px'},solo?'Dữ liệu chỉ nằm trên máy này. Nên sao lưu mỗi Chủ nhật.':'Dùng khi chuyển sang bản chạy riêng hoặc trước khi hết gói Claude.'),
+    h('div',{style:'display:flex;flex-wrap:wrap;gap:8px'},h('button.btn.pri',{type:'button',onclick:async()=>{const c=await pack();out.value=c;try{await navigator.clipboard.writeText(c);out.hidden=true;tell('Đã chép mã sao lưu. Dán vào ghi chú hoặc email để giữ.')}catch{out.hidden=false;out.focus();out.select();tell('Chép toàn bộ mã trong ô trên rồi dán vào ghi chú hoặc email.')}}},'Chép mã sao lưu'),
+      solo?h('button.btn',{type:'button',onclick:async()=>{const a=h('a',{href:URL.createObjectURL(new Blob([await pack()],{type:'text/plain'})),download:`lo-trinh-${today()}.txt`});document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),9000);tell('Đã tạo file sao lưu.')}},'Tải file'):null),
+    out,h('label.f',{style:'margin-top:16px'},h('span',{},'Khôi phục: dán mã vào đây'),inp),
+    h('div',{style:'display:flex;flex-wrap:wrap;gap:8px;margin-top:8px'},h('button.btn',{type:'button',onclick:()=>inp.value.trim()?read(inp.value):tell('Dán mã sao lưu vào ô trên trước.',1)},'Kiểm tra mã'),
+      h('label.btn',{style:'display:inline-flex;align-items:center;cursor:pointer;position:relative'},'Chọn file',h('input',{type:'file',accept:'.txt,text/plain','aria-label':'Chọn file sao lưu',style:'position:absolute;inset:0;opacity:0;width:100%;cursor:pointer',onchange:async e=>{const f=e.target.files[0];if(!f)return;if(f.size>5e6)return tell('File này quá lớn, không phải bản sao lưu.',1);read(await f.text());e.target.value=''}}))),
+    ask,msg)}
 
 /* ---------- nhiệm vụ theo quỹ giờ ---------- */
 const dayDoc=d=>docs['d-'+d]||{};
@@ -459,7 +502,7 @@ function scoreView(){
   fill();
   main.replaceChildren(h('h2',{style:'margin-bottom:12px'},'Điểm và tiến độ'),stats,
     h('div.cols',{style:'margin-top:24px'},h('div',{style:'min-width:0;display:grid;gap:24px'},h('section',{},h('h2',{},'Điểm TOEIC so với mốc'),chart),h('section',{},h('h2',{style:'margin-bottom:10px'},'Các lần test'),table)),
-      h('div',{style:'display:grid;gap:16px'},h('section',{},h('h2',{style:'margin-bottom:10px'},'Nhập điểm'),form),vocab)));
+      h('div',{style:'display:grid;gap:16px'},h('section',{},h('h2',{style:'margin-bottom:10px'},'Nhập điểm'),form),vocab,backupBox())));
   let sig='',W=0;
   const draw=()=>{
     const S='http://www.w3.org/2000/svg', el=(n,a,t)=>{const e=document.createElementNS(S,n);for(const k in a)e.setAttribute(k,a[k]);if(t!=null)e.textContent=t;return e};
@@ -504,6 +547,7 @@ let seen=today();document.addEventListener('visibilitychange',()=>{if(!document.
 const boot=s=>{if(s){Object.assign(filter,s.filter);Object.assign(draft,s.draft);Object.assign(sd,s.sd)}$('#sync').textContent=syncMsg;route();connect()};
 const hot=window.claude?.hot;
 if(hot?.snapshot)try{hot.snapshot(()=>({filter,draft,sd}))}catch{}
+if(solo&&isSecureContext&&location.protocol!=='file:'){navigator.serviceWorker?.register('sw.js').catch(()=>{});navigator.storage?.persist?.().catch(()=>{})}
 if(typeof hot?.ready==='function')hot.ready(boot);else boot(hot?.data);
 }}
 </script>
